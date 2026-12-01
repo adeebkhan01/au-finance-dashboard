@@ -1,17 +1,13 @@
 {
-  "fetchedAt": "2026-11-30T08:50:32.891Z",
+  "fetchedAt": "2026-12-01T02:53:20.466Z",
   "fx": {
     "audusd": {
       "value": 0.66,
       "change": -0.04,
-      "changePercent": -5.69,
+      "changePercent": -5.62,
       "previousClose": 0.7,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 0.7
-        },
         {
           "date": "2026-11-02",
           "close": 0.7
@@ -95,16 +91,16 @@
         {
           "date": "2026-11-30",
           "close": 0.66
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.66
         }
       ],
       "label": "AUD/USD",
       "symbol": "AUDUSD=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-08-30",
-          "close": 0.72
-        },
         {
           "date": "2026-08-31",
           "close": 0.72
@@ -364,13 +360,13 @@
         {
           "date": "2026-11-30",
           "close": 0.66
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.66
         }
       ],
       "h6m": [
-        {
-          "date": "2026-05-24",
-          "close": 0.72
-        },
         {
           "date": "2026-05-31",
           "close": 0.71
@@ -477,6 +473,10 @@
         },
         {
           "date": "2026-11-30",
+          "close": 0.66
+        },
+        {
+          "date": "2026-12-01",
           "close": 0.66
         }
       ],
@@ -1112,20 +1112,20 @@
         {
           "date": "2026-11-30",
           "close": 0.66
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.66
         }
       ]
     },
     "audeur": {
       "value": 0.61,
       "change": -0.02,
-      "changePercent": -3.45,
+      "changePercent": -3.15,
       "previousClose": 0.63,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 0.63
-        },
         {
           "date": "2026-11-02",
           "close": 0.63
@@ -1209,16 +1209,16 @@
         {
           "date": "2026-11-30",
           "close": 0.61
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.61
         }
       ],
       "label": "AUD/EUR",
       "symbol": "AUDEUR=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-08-30",
-          "close": 0.62
-        },
         {
           "date": "2026-08-31",
           "close": 0.62
@@ -1478,13 +1478,13 @@
         {
           "date": "2026-11-30",
           "close": 0.61
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.61
         }
       ],
       "h6m": [
-        {
-          "date": "2026-05-24",
-          "close": 0.62
-        },
         {
           "date": "2026-05-31",
           "close": 0.61
@@ -1591,6 +1591,10 @@
         },
         {
           "date": "2026-11-30",
+          "close": 0.61
+        },
+        {
+          "date": "2026-12-01",
           "close": 0.61
         }
       ],
@@ -2226,20 +2230,20 @@
         {
           "date": "2026-11-30",
           "close": 0.61
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.61
         }
       ]
     },
     "audcny": {
-      "value": 4.41,
-      "change": -0.27,
-      "changePercent": -5.87,
+      "value": 4.4,
+      "change": -0.28,
+      "changePercent": -6.08,
       "previousClose": 4.68,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 4.68
-        },
         {
           "date": "2026-11-02",
           "close": 4.68
@@ -2322,17 +2326,17 @@
         },
         {
           "date": "2026-11-30",
-          "close": 4.41
+          "close": 4.43
+        },
+        {
+          "date": "2026-12-01",
+          "close": 4.4
         }
       ],
       "label": "AUD/CNY",
       "symbol": "AUDCNY=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-08-30",
-          "close": 4.82
-        },
         {
           "date": "2026-08-31",
           "close": 4.82
@@ -2591,14 +2595,14 @@
         },
         {
           "date": "2026-11-30",
-          "close": 4.41
+          "close": 4.43
+        },
+        {
+          "date": "2026-12-01",
+          "close": 4.4
         }
       ],
       "h6m": [
-        {
-          "date": "2026-05-24",
-          "close": 4.87
-        },
         {
           "date": "2026-05-31",
           "close": 4.77
@@ -2705,7 +2709,11 @@
         },
         {
           "date": "2026-11-30",
-          "close": 4.41
+          "close": 4.43
+        },
+        {
+          "date": "2026-12-01",
+          "close": 4.4
         }
       ],
       "h3y": [
@@ -3339,21 +3347,21 @@
         },
         {
           "date": "2026-11-30",
-          "close": 4.41
+          "close": 4.43
+        },
+        {
+          "date": "2026-12-01",
+          "close": 4.4
         }
       ]
     },
     "audjpy": {
-      "value": 105.75,
-      "change": -5.13,
-      "changePercent": -4.62,
+      "value": 105.87,
+      "change": -5.02,
+      "changePercent": -4.52,
       "previousClose": 110.88,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 110.88
-        },
         {
           "date": "2026-11-02",
           "close": 110.81
@@ -3436,17 +3444,17 @@
         },
         {
           "date": "2026-11-30",
-          "close": 105.75
+          "close": 106.07
+        },
+        {
+          "date": "2026-12-01",
+          "close": 105.86
         }
       ],
       "label": "AUD/JPY",
       "symbol": "AUDJPY=X",
       "dec": 2,
       "h3m": [
-        {
-          "date": "2026-08-30",
-          "close": 114.64
-        },
         {
           "date": "2026-08-31",
           "close": 114.54
@@ -3705,14 +3713,14 @@
         },
         {
           "date": "2026-11-30",
-          "close": 105.75
+          "close": 106.07
+        },
+        {
+          "date": "2026-12-01",
+          "close": 105.86
         }
       ],
       "h6m": [
-        {
-          "date": "2026-05-24",
-          "close": 114.63
-        },
         {
           "date": "2026-05-31",
           "close": 113.06
@@ -3819,7 +3827,11 @@
         },
         {
           "date": "2026-11-30",
-          "close": 105.75
+          "close": 106.07
+        },
+        {
+          "date": "2026-12-01",
+          "close": 105.87
         }
       ],
       "h3y": [
@@ -4453,7 +4465,11 @@
         },
         {
           "date": "2026-11-30",
-          "close": 105.75
+          "close": 106.07
+        },
+        {
+          "date": "2026-12-01",
+          "close": 105.87
         }
       ]
     }
@@ -4461,14 +4477,10 @@
   "audusd": {
     "value": 0.66,
     "change": -0.04,
-    "changePercent": -5.69,
+    "changePercent": -5.62,
     "previousClose": 0.7,
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "history": [
-      {
-        "date": "2026-10-30",
-        "close": 0.7
-      },
       {
         "date": "2026-11-02",
         "close": 0.7
@@ -4552,16 +4564,16 @@
       {
         "date": "2026-11-30",
         "close": 0.66
+      },
+      {
+        "date": "2026-12-01",
+        "close": 0.66
       }
     ],
     "label": "AUD/USD",
     "symbol": "AUDUSD=X",
     "dec": 4,
     "h3m": [
-      {
-        "date": "2026-08-30",
-        "close": 0.72
-      },
       {
         "date": "2026-08-31",
         "close": 0.72
@@ -4821,13 +4833,13 @@
       {
         "date": "2026-11-30",
         "close": 0.66
+      },
+      {
+        "date": "2026-12-01",
+        "close": 0.66
       }
     ],
     "h6m": [
-      {
-        "date": "2026-05-24",
-        "close": 0.72
-      },
       {
         "date": "2026-05-31",
         "close": 0.71
@@ -4934,6 +4946,10 @@
       },
       {
         "date": "2026-11-30",
+        "close": 0.66
+      },
+      {
+        "date": "2026-12-01",
         "close": 0.66
       }
     ],
@@ -5569,6 +5585,10 @@
       {
         "date": "2026-11-30",
         "close": 0.66
+      },
+      {
+        "date": "2026-12-01",
+        "close": 0.66
       }
     ]
   },
@@ -5766,11 +5786,11 @@
   },
   "energy": {
     "wti": {
-      "value": 83.91,
-      "change": -20.21,
-      "changePercent": -19.41,
+      "value": 82.95,
+      "change": -21.17,
+      "changePercent": -20.33,
       "previousClose": 104.12,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
         {
           "date": "2026-10-30",
@@ -5854,18 +5874,22 @@
         },
         {
           "date": "2026-11-30",
-          "close": 83.91
+          "close": 82.4
+        },
+        {
+          "date": "2026-12-01",
+          "close": 82.95
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 91.82,
-      "change": -25.82,
-      "changePercent": -21.95,
+      "value": 88.5,
+      "change": -29.14,
+      "changePercent": -24.77,
       "previousClose": 117.64,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
         {
           "date": "2026-10-30",
@@ -5949,18 +5973,22 @@
         },
         {
           "date": "2026-11-30",
-          "close": 91.82
+          "close": 95.66
+        },
+        {
+          "date": "2026-12-01",
+          "close": 88.5
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.46,
-      "change": 0.56,
-      "changePercent": 19.32,
+      "value": 3.41,
+      "change": 0.51,
+      "changePercent": 17.6,
       "previousClose": 2.9,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "history": [
         {
           "date": "2026-10-30",
@@ -6044,7 +6072,11 @@
         },
         {
           "date": "2026-11-30",
-          "close": 3.46
+          "close": 3.38
+        },
+        {
+          "date": "2026-12-01",
+          "close": 3.41
         }
       ],
       "name": "Natural Gas",
@@ -6130,16 +6162,12 @@
     ]
   },
   "asx200": {
-    "value": 8929,
-    "change": 20.9,
-    "changePercent": 0.23,
+    "value": 8991.9,
+    "change": 83.8,
+    "changePercent": 0.94,
     "previousClose": 8908.1,
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "history": [
-      {
-        "date": "2026-10-29",
-        "close": 8908.1
-      },
       {
         "date": "2026-11-01",
         "close": 8856.5
@@ -6221,134 +6249,138 @@
         "close": 8833.6
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-11-29",
         "close": 8929
+      },
+      {
+        "date": "2026-12-01",
+        "close": 8991.9
       }
     ]
   },
   "sectors": [
     {
       "name": "Financials",
-      "changePercent": 1.08,
+      "changePercent": 0.86,
       "stocks": [
         {
           "name": "CBA",
-          "price": 170.2,
-          "changePercent": 0.54
+          "price": 171.72,
+          "changePercent": 0.89
         },
         {
           "name": "WBC",
-          "price": 36.11,
-          "changePercent": 1.04
+          "price": 36.41,
+          "changePercent": 0.82
         },
         {
           "name": "ANZ",
-          "price": 39.4,
-          "changePercent": 1.08
+          "price": 39.51,
+          "changePercent": 0.27
         },
         {
           "name": "NAB",
-          "price": 36.93,
-          "changePercent": 1.65
+          "price": 37.47,
+          "changePercent": 1.45
         }
       ]
     },
     {
       "name": "Materials",
-      "changePercent": 1.47,
+      "changePercent": 0.56,
       "stocks": [
         {
           "name": "BHP",
-          "price": 55.68,
-          "changePercent": 1.13
+          "price": 55.81,
+          "changePercent": 0.22
         },
         {
           "name": "RIO",
-          "price": 145.59,
-          "changePercent": 2.61
+          "price": 145.87,
+          "changePercent": 0.19
         },
         {
           "name": "FMG",
-          "price": 14.27,
-          "changePercent": 1.13
+          "price": 14.35,
+          "changePercent": 0.53
         },
         {
           "name": "MIN",
-          "price": 40.7,
-          "changePercent": 0.99
+          "price": 41.22,
+          "changePercent": 1.28
         }
       ]
     },
     {
       "name": "Health Care",
-      "changePercent": -1.05,
+      "changePercent": 0.79,
       "stocks": [
         {
           "name": "CSL",
-          "price": 207.74,
-          "changePercent": 0.42
+          "price": 206.85,
+          "changePercent": -0.43
         },
         {
           "name": "COH",
-          "price": 143.83,
-          "changePercent": -3.81
+          "price": 147.85,
+          "changePercent": 2.79
         },
         {
           "name": "RMD",
-          "price": 36.08,
-          "changePercent": -0.74
+          "price": 36.13,
+          "changePercent": 0.14
         },
         {
           "name": "SHL",
-          "price": 21.54,
-          "changePercent": -0.09
+          "price": 21.68,
+          "changePercent": 0.65
         }
       ]
     },
     {
       "name": "Consumer Discretionary",
-      "changePercent": -0.04,
+      "changePercent": -0.25,
       "stocks": [
         {
           "name": "WES",
-          "price": 78.65,
-          "changePercent": 0.68
+          "price": 78.75,
+          "changePercent": 0.12
         },
         {
           "name": "HVN",
-          "price": 4.08,
-          "changePercent": -1.45
+          "price": 4.05,
+          "changePercent": -0.74
         },
         {
           "name": "JBH",
-          "price": 76.7,
-          "changePercent": -0.17
+          "price": 76.11,
+          "changePercent": -0.77
         },
         {
           "name": "ALL",
-          "price": 65.84,
-          "changePercent": 0.77
+          "price": 66.1,
+          "changePercent": 0.39
         }
       ]
     },
     {
       "name": "Industrials",
-      "changePercent": 0.51,
+      "changePercent": 0.38,
       "stocks": [
         {
           "name": "TCL",
-          "price": 15.36,
-          "changePercent": 1.19
+          "price": 15.28,
+          "changePercent": -0.52
         },
         {
           "name": "BXB",
-          "price": 22.53,
-          "changePercent": 0
+          "price": 22.62,
+          "changePercent": 0.38
         },
         {
           "name": "QAN",
-          "price": 9.68,
-          "changePercent": 0.83
+          "price": 9.84,
+          "changePercent": 1.65
         },
         {
           "name": "SYD",
@@ -6359,157 +6391,157 @@
     },
     {
       "name": "Real Estate",
-      "changePercent": -0.17,
+      "changePercent": 1.35,
       "stocks": [
         {
           "name": "GMG",
-          "price": 28.01,
-          "changePercent": -1.06
+          "price": 28.67,
+          "changePercent": 2.36
         },
         {
           "name": "SGP",
-          "price": 4.44,
-          "changePercent": 1.37
+          "price": 4.46,
+          "changePercent": 0.45
         },
         {
           "name": "GPT",
-          "price": 5,
-          "changePercent": -0.99
+          "price": 5.09,
+          "changePercent": 1.8
         },
         {
           "name": "MGR",
-          "price": 1.9,
-          "changePercent": 0
+          "price": 1.92,
+          "changePercent": 0.79
         }
       ]
     },
     {
       "name": "Consumer Staples",
-      "changePercent": -0.25,
+      "changePercent": -0.01,
       "stocks": [
         {
           "name": "WOW",
-          "price": 41.82,
-          "changePercent": 0.22
+          "price": 41.93,
+          "changePercent": 0.25
         },
         {
           "name": "COL",
-          "price": 21.83,
-          "changePercent": -0.37
+          "price": 21.78,
+          "changePercent": -0.23
         },
         {
           "name": "TWE",
-          "price": 6.09,
-          "changePercent": 0.16
+          "price": 6.17,
+          "changePercent": 1.31
         },
         {
           "name": "A2M",
-          "price": 5.91,
-          "changePercent": -1.01
+          "price": 5.83,
+          "changePercent": -1.35
         }
       ]
     },
     {
       "name": "Energy",
-      "changePercent": 0.19,
+      "changePercent": 2.02,
       "stocks": [
         {
           "name": "WDS",
-          "price": 31.53,
-          "changePercent": 0.61
+          "price": 32.24,
+          "changePercent": 2.24
         },
         {
           "name": "STO",
-          "price": 8.65,
-          "changePercent": -0.8
+          "price": 8.86,
+          "changePercent": 2.43
         },
         {
           "name": "ORG",
-          "price": 12.28,
-          "changePercent": -0.65
+          "price": 12.52,
+          "changePercent": 1.91
         },
         {
           "name": "WHC",
-          "price": 7.66,
-          "changePercent": 1.59
+          "price": 7.78,
+          "changePercent": 1.5
         }
       ]
     },
     {
       "name": "Info Technology",
-      "changePercent": 3.21,
+      "changePercent": 0.92,
       "stocks": [
         {
           "name": "XRO",
-          "price": 75.01,
-          "changePercent": 0.01
+          "price": 76.43,
+          "changePercent": 1.89
         },
         {
           "name": "WTC",
-          "price": 58,
-          "changePercent": 7.67
+          "price": 58.69,
+          "changePercent": 1.18
         },
         {
           "name": "CPU",
-          "price": 48.09,
-          "changePercent": 2.45
+          "price": 49.1,
+          "changePercent": 2.1
         },
         {
           "name": "APX",
-          "price": 1.33,
-          "changePercent": 2.71
+          "price": 1.31,
+          "changePercent": -1.51
         }
       ]
     },
     {
       "name": "Comm Services",
-      "changePercent": 0.3,
+      "changePercent": -1.13,
       "stocks": [
         {
           "name": "TLS",
-          "price": 5.19,
-          "changePercent": -0.19
+          "price": 5.22,
+          "changePercent": 0.58
         },
         {
           "name": "REA",
-          "price": 162.64,
-          "changePercent": 0.49
+          "price": 159.17,
+          "changePercent": -2.13
         },
         {
           "name": "CAR",
-          "price": 25.89,
-          "changePercent": 0.15
+          "price": 25.53,
+          "changePercent": -1.39
         },
         {
           "name": "NWS",
-          "price": 43.93,
-          "changePercent": 0.76
+          "price": 43.23,
+          "changePercent": -1.59
         }
       ]
     },
     {
       "name": "Utilities",
-      "changePercent": -0.84,
+      "changePercent": 1.07,
       "stocks": [
         {
           "name": "AGL",
-          "price": 9.04,
-          "changePercent": -0.11
+          "price": 9.14,
+          "changePercent": 1.11
         },
         {
           "name": "APA",
-          "price": 11.21,
-          "changePercent": 0.45
+          "price": 11.35,
+          "changePercent": 1.25
         },
         {
           "name": "ORG",
-          "price": 12.28,
-          "changePercent": -0.65
+          "price": 12.52,
+          "changePercent": 1.91
         },
         {
           "name": "MEZ",
           "price": 4.46,
-          "changePercent": -3.04
+          "changePercent": 0
         }
       ]
     }
@@ -6520,15 +6552,11 @@
       "name": "Commonwealth Bank",
       "ticker": "CBA",
       "color": "#f59e0b",
-      "price": 170.2,
-      "change": 3.48,
-      "changePercent": 2.09,
+      "price": 171.7,
+      "change": 4.98,
+      "changePercent": 2.99,
       "previousClose": 166.72,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 166.72
-        },
         {
           "date": "2026-11-01",
           "close": 165.05
@@ -6610,8 +6638,12 @@
           "close": 169.29
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 170.2
+        },
+        {
+          "date": "2026-12-01",
+          "close": 171.7
         }
       ]
     },
@@ -6620,15 +6652,11 @@
       "name": "NAB",
       "ticker": "NAB",
       "color": "#1a7a4a",
-      "price": 36.93,
-      "change": -4.58,
-      "changePercent": -11.03,
+      "price": 37.47,
+      "change": -4.04,
+      "changePercent": -9.73,
       "previousClose": 41.51,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 41.51
-        },
         {
           "date": "2026-11-01",
           "close": 40.91
@@ -6710,8 +6738,12 @@
           "close": 36.33
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 36.93
+        },
+        {
+          "date": "2026-12-01",
+          "close": 37.47
         }
       ]
     },
@@ -6720,15 +6752,11 @@
       "name": "ANZ",
       "ticker": "ANZ",
       "color": "#2563eb",
-      "price": 39.4,
-      "change": -1.41,
-      "changePercent": -3.46,
+      "price": 39.5,
+      "change": -1.31,
+      "changePercent": -3.21,
       "previousClose": 40.81,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 40.81
-        },
         {
           "date": "2026-11-01",
           "close": 40.56
@@ -6810,8 +6838,12 @@
           "close": 38.98
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 39.4
+        },
+        {
+          "date": "2026-12-01",
+          "close": 39.5
         }
       ]
     },
@@ -6820,15 +6852,11 @@
       "name": "Westpac",
       "ticker": "WBC",
       "color": "#c23a3a",
-      "price": 36.11,
-      "change": -0.71,
-      "changePercent": -1.93,
+      "price": 36.41,
+      "change": -0.41,
+      "changePercent": -1.11,
       "previousClose": 36.82,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 36.82
-        },
         {
           "date": "2026-11-01",
           "close": 37.19
@@ -6910,8 +6938,12 @@
           "close": 35.74
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 36.11
+        },
+        {
+          "date": "2026-12-01",
+          "close": 36.41
         }
       ]
     }
@@ -6922,15 +6954,11 @@
       "name": "BHP Group",
       "ticker": "BHP",
       "color": "#1a7a4a",
-      "price": 55.68,
-      "change": -1.88,
-      "changePercent": -3.27,
+      "price": 55.81,
+      "change": -1.75,
+      "changePercent": -3.04,
       "previousClose": 57.56,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 57.56
-        },
         {
           "date": "2026-11-01",
           "close": 56.74
@@ -7012,8 +7040,12 @@
           "close": 55.06
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 55.68
+        },
+        {
+          "date": "2026-12-01",
+          "close": 55.81
         }
       ]
     },
@@ -7022,15 +7054,11 @@
       "name": "Rio Tinto",
       "ticker": "RIO",
       "color": "#2563eb",
-      "price": 145.59,
-      "change": -1.72,
-      "changePercent": -1.17,
+      "price": 145.86,
+      "change": -1.45,
+      "changePercent": -0.98,
       "previousClose": 147.31,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 147.31
-        },
         {
           "date": "2026-11-01",
           "close": 145.59
@@ -7112,8 +7140,12 @@
           "close": 141.88
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 145.59
+        },
+        {
+          "date": "2026-12-01",
+          "close": 145.86
         }
       ]
     },
@@ -7122,15 +7154,11 @@
       "name": "Fortescue",
       "ticker": "FMG",
       "color": "#f59e0b",
-      "price": 14.27,
-      "change": 0,
-      "changePercent": 0,
+      "price": 14.35,
+      "change": 0.08,
+      "changePercent": 0.53,
       "previousClose": 14.27,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 14.27
-        },
         {
           "date": "2026-11-01",
           "close": 14.27
@@ -7212,8 +7240,12 @@
           "close": 14.11
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 14.27
+        },
+        {
+          "date": "2026-12-01",
+          "close": 14.35
         }
       ]
     },
@@ -7222,15 +7254,11 @@
       "name": "Woodside",
       "ticker": "WDS",
       "color": "#7c3aed",
-      "price": 31.53,
-      "change": -1.8,
-      "changePercent": -5.4,
+      "price": 32.24,
+      "change": -1.09,
+      "changePercent": -3.29,
       "previousClose": 33.33,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 33.33
-        },
         {
           "date": "2026-11-01",
           "close": 33.42
@@ -7312,8 +7340,12 @@
           "close": 31.34
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-29",
           "close": 31.53
+        },
+        {
+          "date": "2026-12-01",
+          "close": 32.24
         }
       ]
     }
@@ -7321,21 +7353,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3674.5,
-      "change": -224.4,
-      "changePercent": -5.76
+      "price": 3642.2,
+      "change": -256.7,
+      "changePercent": -6.58
     },
     {
       "name": "Silver",
-      "price": 44.13,
-      "change": -4.97,
-      "changePercent": -10.12
+      "price": 43.39,
+      "change": -5.71,
+      "changePercent": -11.62
     },
     {
       "name": "Copper",
-      "price": 5.62,
-      "change": -0.84,
-      "changePercent": -13.02
+      "price": 5.58,
+      "change": -0.88,
+      "changePercent": -13.63
     }
   ],
   "housing": {
@@ -7671,17 +7703,38 @@
   ],
   "news": [
     {
-      "title": "Great Southern strikes bonanza gold on parallel WA trends",
-      "link": "https://www.smh.com.au/business/companies/great-southern-strikes-bonanza-gold-on-parallel-wa-trends-20261130-p61ij0.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Great Southern Mining has struck 7m at 4.6g/t gold from surface, including 2m at 15.19g/t, at Golden Boulder in WA, with a parallel trend yielding 1m at 47.8g/t.",
-      "pubDate": "Mon, 30 Nov 2026 16:23:02 +1100",
+      "title": "ASX opens higher as banks, property stocks rise; Tesla-SpaceX merger talk heats up",
+      "link": "https://www.smh.com.au/business/markets/asx-set-for-flat-start-ai-stocks-boost-wall-street-20261201-p61ilh.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The Australian sharemarket opened higher again this morning after more gains for technology stocks helped Wall Street trim the losses for its manic November.",
+      "pubDate": "Tue, 01 Dec 2026 10:51:25 +1100",
       "source": "SMH"
     },
     {
-      "title": "TMK Energy turns drill bit on eighth Mongolian gas production well",
-      "link": "https://www.smh.com.au/business/companies/tmk-energy-turns-drill-bit-on-eighth-mongolian-gas-production-well-20261130-p61ifw.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "TMK Energy has started drilling the eighth production well at its Mongolian gas project and expects the entire pilot field online by mid-December after completing upgrades.",
-      "pubDate": "Mon, 30 Nov 2026 13:17:10 +1100",
+      "title": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly",
+      "link": "https://www.smh.com.au/business/markets/focus-on-inflation-or-the-ai-boom-fed-s-good-family-fight-could-turn-ugly-20261201-p61in3.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "As inflation edges higher and the sharemarket’s AI boom falters, the US central bank’s policymakers find themselves in a tough dilemma when they meet next week.",
+      "pubDate": "Tue, 01 Dec 2026 12:08:41 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "Victoria, NSW face 2029 power supply crunch as Snowy 2.0 delays bite",
+      "link": "https://www.smh.com.au/business/the-economy/victoria-nsw-face-2029-power-supply-crunch-as-snowy-2-0-delays-bite-20261201-p61ih5.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "A major setback in the delivery of Australia’s largest renewable energy project will leave the grid precariously balanced as more coal plants are retired.",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "Aureka jags 684g/t gold jackpot at Victorian project",
+      "link": "https://www.smh.com.au/business/companies/aureka-jags-684g-t-gold-jackpot-at-victorian-project-20261201-p61it3.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Aureka has hit a record 0.17m intercept grading 684g/t gold at its Irvine project in Victoria. The hit is part of a wider 8.44m zone at 18.38g/t gold and lies 50m from a previous record intercept.",
+      "pubDate": "Tue, 01 Dec 2026 13:17:32 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "Great Southern pockets early $1M payday to fuel WA gold hunt",
+      "link": "https://www.smh.com.au/business/companies/great-southern-pockets-early-1m-payday-to-fuel-wa-gold-hunt-20261201-p61irz.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Great Southern Mining has secured an early $1M payment from Regis Resources under its deal to sell Southern Star, bolstering its war chest for WA gold drilling in 2027.",
+      "pubDate": "Tue, 01 Dec 2026 12:28:42 +1100",
       "source": "SMH"
     },
     {
@@ -7692,25 +7745,25 @@
       "source": "SMH"
     },
     {
-      "title": "Lindian primed for first rare earths production in Malawi",
-      "link": "https://www.smh.com.au/business/companies/lindian-primed-for-first-rare-earths-production-in-malawi-20261130-p61ijb.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Lindian Resources is set to become a rare earths producer at its Kangankunde project in Malawi next week, on time and on budget, with buyers lined up for its first concentrate.",
-      "pubDate": "Mon, 30 Nov 2026 16:41:07 +1100",
+      "title": "Sea monsters: The race to make giant floating data centres heats up",
+      "link": "https://www.smh.com.au/business/companies/the-race-to-build-the-world-s-first-large-floating-data-centre-heats-up-20261201-p61imy.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Hate the thought of having a data centre next door? This one is going on a river.",
+      "pubDate": "Tue, 01 Dec 2026 11:18:18 +1100",
       "source": "SMH"
     },
     {
-      "title": "Sarytogan graphite shines in European battery tests",
-      "link": "https://www.smh.com.au/business/companies/sarytogan-graphite-shines-in-european-battery-tests-20261130-p61igs.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Initial Spanish battery testwork on Sarytogan Graphite’s Kazakh graphite has shone, nailing 94.7 per cent first-cycle efficiency, close to premium anode performance levels.",
-      "pubDate": "Mon, 30 Nov 2026 14:18:48 +1100",
-      "source": "SMH"
+      "title": "Australia's Lyon replacement labels himself a 'failed wicketkeeper'",
+      "link": "https://www.abc.net.au/news/2026-12-01/cricket-corey-rocchiccioli-bunnings-keeper-test-squad-lyon/107445370",
+      "snippet": "",
+      "pubDate": "Mon, 30 Nov 2026 20:47:36 +0000",
+      "source": "ABC"
     },
     {
-      "title": "Forrestania lifts WA gold resource as Johnson Range mining begins",
-      "link": "https://www.smh.com.au/business/companies/forrestania-lifts-wa-gold-resource-as-johnson-range-mining-begins-20261130-p61ifk.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Forrestania Resources has upgraded its WA Johnson Range gold resource to 145,320 ounces and started mining. The company has also inked a 2Mt ore deal with Riversgold.",
-      "pubDate": "Mon, 30 Nov 2026 12:50:42 +1100",
-      "source": "SMH"
+      "title": "Birdwatching grounds Jenna Forrester as her career continues to soar",
+      "link": "https://www.abc.net.au/news/2026-12-01/jenna-forrester-world-short-course-swimming-championships/107240276",
+      "snippet": "",
+      "pubDate": "Mon, 30 Nov 2026 18:58:43 +0000",
+      "source": "ABC"
     },
     {
       "title": "Nathan Lyon to play on following Test axing",
@@ -7727,31 +7780,10 @@
       "source": "SMH"
     },
     {
-      "title": "Right Resources lights up 3km NSW tungsten corridor",
-      "link": "https://www.smh.com.au/business/companies/right-resources-lights-up-3km-nsw-tungsten-corridor-20261130-p61iib.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Right Resources has expanded its NSW Moonlight tungsten footprint beyond 3km, with rock chips grading up to 2.19% tungsten trioxide and approvals secured for maiden drilling.",
-      "pubDate": "Mon, 30 Nov 2026 15:46:14 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
       "link": "https://www.abc.net.au/news/2026-11-30/boxing-jermell-charlo-tim-tszyu-fight-chance-washed-dead/107442076",
       "snippet": "",
       "pubDate": "Mon, 30 Nov 2026 00:41:46 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Aussie world champs claim bronze after shock loss to Japan at Dubai 7s",
-      "link": "https://www.abc.net.au/news/2026-11-30/rugby-sevens-dubai-world-series-australia-third-japan/107441634",
-      "snippet": "",
-      "pubDate": "Sun, 29 Nov 2026 22:37:13 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Manchester City to lodge VAR complaint after 'blatant' missed penalty",
-      "link": "https://www.abc.net.au/news/2026-11-30/football-man-city-vs-arsenal-var-drama-premier-league/107441278",
-      "snippet": "",
-      "pubDate": "Sun, 29 Nov 2026 20:53:49 +0000",
       "source": "ABC"
     }
   ]
