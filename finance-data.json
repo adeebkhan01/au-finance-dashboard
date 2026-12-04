@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-04T08:05:16.712Z",
+  "fetchedAt": "2026-12-04T21:04:39.275Z",
   "fx": {
     "audusd": {
       "value": 0.66,
       "change": -0.04,
-      "changePercent": -5.61,
+      "changePercent": -5.53,
       "previousClose": 0.7,
       "asOf": "2026-12-04",
       "history": [
@@ -1122,7 +1122,7 @@
     "audeur": {
       "value": 0.61,
       "change": -0.01,
-      "changePercent": -2.14,
+      "changePercent": -2.28,
       "previousClose": 0.62,
       "asOf": "2026-12-04",
       "history": [
@@ -2238,9 +2238,9 @@
       ]
     },
     "audcny": {
-      "value": 4.38,
+      "value": 4.39,
       "change": -0.26,
-      "changePercent": -5.68,
+      "changePercent": -5.52,
       "previousClose": 4.65,
       "asOf": "2026-12-04",
       "history": [
@@ -2334,7 +2334,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 4.38
+          "close": 4.39
         }
       ],
       "label": "AUD/CNY",
@@ -2603,7 +2603,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 4.38
+          "close": 4.39
         }
       ],
       "h6m": [
@@ -2717,7 +2717,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 4.38
+          "close": 4.39
         }
       ],
       "h3y": [
@@ -3351,14 +3351,14 @@
         },
         {
           "date": "2026-12-04",
-          "close": 4.38
+          "close": 4.39
         }
       ]
     },
     "audjpy": {
-      "value": 105.84,
-      "change": -4.58,
-      "changePercent": -4.15,
+      "value": 105.72,
+      "change": -4.7,
+      "changePercent": -4.25,
       "previousClose": 110.42,
       "asOf": "2026-12-04",
       "history": [
@@ -3452,7 +3452,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 105.84
+          "close": 105.72
         }
       ],
       "label": "AUD/JPY",
@@ -3721,7 +3721,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 105.84
+          "close": 105.72
         }
       ],
       "h6m": [
@@ -3835,7 +3835,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 105.83
+          "close": 105.72
         }
       ],
       "h3y": [
@@ -4469,7 +4469,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 105.83
+          "close": 105.72
         }
       ]
     }
@@ -4477,7 +4477,7 @@
   "audusd": {
     "value": 0.66,
     "change": -0.04,
-    "changePercent": -5.61,
+    "changePercent": -5.53,
     "previousClose": 0.7,
     "asOf": "2026-12-04",
     "history": [
@@ -5786,9 +5786,9 @@
   },
   "energy": {
     "wti": {
-      "value": 83.54,
-      "change": -4.58,
-      "changePercent": -5.2,
+      "value": 83.2,
+      "change": -4.92,
+      "changePercent": -5.58,
       "previousClose": 88.12,
       "asOf": "2026-12-04",
       "history": [
@@ -5878,16 +5878,16 @@
         },
         {
           "date": "2026-12-04",
-          "close": 83.54
+          "close": 83.2
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 89.32,
-      "change": -5.3,
-      "changePercent": -5.6,
+      "value": 91.64,
+      "change": -2.98,
+      "changePercent": -3.15,
       "previousClose": 94.62,
       "asOf": "2026-12-04",
       "history": [
@@ -5977,16 +5977,16 @@
         },
         {
           "date": "2026-12-04",
-          "close": 89.32
+          "close": 91.64
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.65,
-      "change": 0.69,
-      "changePercent": 23.32,
+      "value": 3.56,
+      "change": 0.6,
+      "changePercent": 20.31,
       "previousClose": 2.96,
       "asOf": "2026-12-04",
       "history": [
@@ -6076,7 +6076,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 3.65
+          "close": 3.56
         }
       ],
       "name": "Natural Gas",
@@ -6650,6 +6650,10 @@
           "close": 174.92
         },
         {
+          "date": "2026-12-03",
+          "close": 176.74
+        },
+        {
           "date": "2026-12-04",
           "close": 176.74
         }
@@ -6752,6 +6756,10 @@
         {
           "date": "2026-12-02",
           "close": 38.76
+        },
+        {
+          "date": "2026-12-03",
+          "close": 38.57
         },
         {
           "date": "2026-12-04",
@@ -6858,6 +6866,10 @@
           "close": 40.75
         },
         {
+          "date": "2026-12-03",
+          "close": 41.09
+        },
+        {
           "date": "2026-12-04",
           "close": 41.09
         }
@@ -6960,6 +6972,10 @@
         {
           "date": "2026-12-02",
           "close": 37.51
+        },
+        {
+          "date": "2026-12-03",
+          "close": 37.72
         },
         {
           "date": "2026-12-04",
@@ -7068,6 +7084,10 @@
           "close": 57.41
         },
         {
+          "date": "2026-12-03",
+          "close": 57.09
+        },
+        {
           "date": "2026-12-04",
           "close": 57.09
         }
@@ -7170,6 +7190,10 @@
         {
           "date": "2026-12-02",
           "close": 148.73
+        },
+        {
+          "date": "2026-12-03",
+          "close": 148.67
         },
         {
           "date": "2026-12-04",
@@ -7276,6 +7300,10 @@
           "close": 14.8
         },
         {
+          "date": "2026-12-03",
+          "close": 14.51
+        },
+        {
           "date": "2026-12-04",
           "close": 14.51
         }
@@ -7380,6 +7408,10 @@
           "close": 33.9
         },
         {
+          "date": "2026-12-03",
+          "close": 33.58
+        },
+        {
           "date": "2026-12-04",
           "close": 33.58
         }
@@ -7389,21 +7421,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3655.5,
-      "change": -417.5,
-      "changePercent": -10.25
+      "price": 3808.5,
+      "change": -264.5,
+      "changePercent": -6.49
     },
     {
       "name": "Silver",
-      "price": 43.27,
-      "change": -8.85,
-      "changePercent": -16.99
+      "price": 46.32,
+      "change": -5.8,
+      "changePercent": -11.13
     },
     {
       "name": "Copper",
-      "price": 5.5,
-      "change": -0.9,
-      "changePercent": -14.07
+      "price": 5.65,
+      "change": -0.75,
+      "changePercent": -11.74
     }
   ],
   "housing": {
@@ -7788,17 +7820,24 @@
       "source": "SMH"
     },
     {
-      "title": "Warner snubbed from IPL auction list, Beardman fetches max base price",
-      "link": "https://www.abc.net.au/news/2026-12-04/cricket-warner-snubbed-ipl-auction-shortlist-beardman-max-price/107461148",
+      "title": "Pallister makes it a hat-trick of short course golds",
+      "link": "https://www.abc.net.au/news/2026-12-05/lani-pallister-wins-1500m-free-in-beijing/107465106",
       "snippet": "",
-      "pubDate": "Fri, 04 Dec 2026 00:41:55 +0000",
+      "pubDate": "Fri, 04 Dec 2026 19:42:05 +0000",
       "source": "ABC"
     },
     {
-      "title": "Piastri finds form ahead of $14m F1 showdown between McLaren and Red Bull",
-      "link": "https://www.abc.net.au/news/2026-12-04/oscar-piastri-mclaren-red-bull-abu-dhabi-grand-prix/106998770",
+      "title": "Perth teen breaks 58-year-old Australian under-20 record",
+      "link": "https://www.abc.net.au/news/2026-12-05/charlotte-ehioghae-breaks-australian-junior-200m-record/107465124",
       "snippet": "",
-      "pubDate": "Thu, 03 Dec 2026 21:04:40 +0000",
+      "pubDate": "Fri, 04 Dec 2026 20:12:11 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+      "link": "https://www.abc.net.au/news/2026-12-04/bancroft-scores-100-in-tense-battle-wth-lyon/107464278",
+      "snippet": "",
+      "pubDate": "Fri, 04 Dec 2026 09:25:54 +0000",
       "source": "ABC"
     },
     {
@@ -7813,13 +7852,6 @@
       "link": "https://www.abc.net.au/news/2026-12-04/isaah-yeo-re-signs-with-penrith/107463690",
       "snippet": "",
       "pubDate": "Fri, 04 Dec 2026 06:17:32 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "After 11 years, Josh Addo-Carr returns to Wests Tigers",
-      "link": "https://www.abc.net.au/news/2026-12-04/josh-addo-carr-signs-with-wests-tigers/107461540",
-      "snippet": "",
-      "pubDate": "Fri, 04 Dec 2026 01:17:46 +0000",
       "source": "ABC"
     }
   ]
