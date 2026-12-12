@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-11T15:33:28.364Z",
+  "fetchedAt": "2026-12-12T09:50:43.973Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.03,
-      "changePercent": -4.96,
+      "changePercent": -5.01,
       "previousClose": 0.69,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
         {
           "date": "2026-11-11",
@@ -99,16 +99,16 @@
         {
           "date": "2026-12-11",
           "close": 0.65
+        },
+        {
+          "date": "2026-12-12",
+          "close": 0.65
         }
       ],
       "label": "AUD/USD",
       "symbol": "AUDUSD=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-09-10",
-          "close": 0.72
-        },
         {
           "date": "2026-09-13",
           "close": 0.72
@@ -368,6 +368,10 @@
         {
           "date": "2026-12-11",
           "close": 0.65
+        },
+        {
+          "date": "2026-12-12",
+          "close": 0.65
         }
       ],
       "h6m": [
@@ -477,10 +481,10 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.66
+          "close": 0.65
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "close": 0.65
         }
       ],
@@ -1111,10 +1115,10 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.66
+          "close": 0.65
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "close": 0.65
         }
       ]
@@ -1122,9 +1126,9 @@
     "audeur": {
       "value": 0.6,
       "change": -0.01,
-      "changePercent": -1.71,
+      "changePercent": -1.66,
       "previousClose": 0.62,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
         {
           "date": "2026-11-11",
@@ -1223,10 +1227,6 @@
       "symbol": "AUDEUR=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-09-10",
-          "close": 0.62
-        },
         {
           "date": "2026-09-13",
           "close": 0.62
@@ -1595,7 +1595,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.61
+          "close": 0.6
         },
         {
           "date": "2026-12-11",
@@ -2229,7 +2229,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.61
+          "close": 0.6
         },
         {
           "date": "2026-12-11",
@@ -2238,11 +2238,11 @@
       ]
     },
     "audcny": {
-      "value": 4.36,
-      "change": -0.22,
-      "changePercent": -4.81,
+      "value": 4.35,
+      "change": -0.24,
+      "changePercent": -5.13,
       "previousClose": 4.58,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
         {
           "date": "2026-11-11",
@@ -2334,17 +2334,17 @@
         },
         {
           "date": "2026-12-11",
-          "close": 4.36
+          "close": 4.34
+        },
+        {
+          "date": "2026-12-12",
+          "close": 4.35
         }
       ],
       "label": "AUD/CNY",
       "symbol": "AUDCNY=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-09-10",
-          "close": 4.8
-        },
         {
           "date": "2026-09-13",
           "close": 4.8
@@ -2603,7 +2603,11 @@
         },
         {
           "date": "2026-12-11",
-          "close": 4.36
+          "close": 4.34
+        },
+        {
+          "date": "2026-12-12",
+          "close": 4.35
         }
       ],
       "h6m": [
@@ -2713,11 +2717,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 4.4
+          "close": 4.34
         },
         {
-          "date": "2026-12-11",
-          "close": 4.36
+          "date": "2026-12-12",
+          "close": 4.35
         }
       ],
       "h3y": [
@@ -3347,20 +3351,20 @@
         },
         {
           "date": "2026-12-07",
-          "close": 4.4
+          "close": 4.34
         },
         {
-          "date": "2026-12-11",
-          "close": 4.36
+          "date": "2026-12-12",
+          "close": 4.35
         }
       ]
     },
     "audjpy": {
-      "value": 105.18,
-      "change": -3.84,
-      "changePercent": -3.53,
+      "value": 105.29,
+      "change": -3.73,
+      "changePercent": -3.43,
       "previousClose": 109.02,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
         {
           "date": "2026-11-11",
@@ -3452,17 +3456,13 @@
         },
         {
           "date": "2026-12-11",
-          "close": 105.18
+          "close": 104.89
         }
       ],
       "label": "AUD/JPY",
       "symbol": "AUDJPY=X",
       "dec": 2,
       "h3m": [
-        {
-          "date": "2026-09-10",
-          "close": 110.54
-        },
         {
           "date": "2026-09-13",
           "close": 109.73
@@ -3721,7 +3721,7 @@
         },
         {
           "date": "2026-12-11",
-          "close": 105.18
+          "close": 104.89
         }
       ],
       "h6m": [
@@ -3831,11 +3831,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 106.33
+          "close": 104.89
         },
         {
           "date": "2026-12-11",
-          "close": 105.18
+          "close": 105.29
         }
       ],
       "h3y": [
@@ -4465,11 +4465,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 106.33
+          "close": 104.89
         },
         {
           "date": "2026-12-11",
-          "close": 105.18
+          "close": 105.29
         }
       ]
     }
@@ -4477,9 +4477,9 @@
   "audusd": {
     "value": 0.65,
     "change": -0.03,
-    "changePercent": -4.96,
+    "changePercent": -5.01,
     "previousClose": 0.69,
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "history": [
       {
         "date": "2026-11-11",
@@ -4572,16 +4572,16 @@
       {
         "date": "2026-12-11",
         "close": 0.65
+      },
+      {
+        "date": "2026-12-12",
+        "close": 0.65
       }
     ],
     "label": "AUD/USD",
     "symbol": "AUDUSD=X",
     "dec": 4,
     "h3m": [
-      {
-        "date": "2026-09-10",
-        "close": 0.72
-      },
       {
         "date": "2026-09-13",
         "close": 0.72
@@ -4841,6 +4841,10 @@
       {
         "date": "2026-12-11",
         "close": 0.65
+      },
+      {
+        "date": "2026-12-12",
+        "close": 0.65
       }
     ],
     "h6m": [
@@ -4950,10 +4954,10 @@
       },
       {
         "date": "2026-12-07",
-        "close": 0.66
+        "close": 0.65
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "close": 0.65
       }
     ],
@@ -5584,10 +5588,10 @@
       },
       {
         "date": "2026-12-07",
-        "close": 0.66
+        "close": 0.65
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "close": 0.65
       }
     ]
@@ -5786,16 +5790,12 @@
   },
   "energy": {
     "wti": {
-      "value": 76.37,
-      "change": -10.16,
-      "changePercent": -11.74,
+      "value": 77.2,
+      "change": -9.33,
+      "changePercent": -10.78,
       "previousClose": 86.53,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
-        {
-          "date": "2026-11-11",
-          "close": 86.53
-        },
         {
           "date": "2026-11-12",
           "close": 88.74
@@ -5878,23 +5878,19 @@
         },
         {
           "date": "2026-12-11",
-          "close": 76.37
+          "close": 77.2
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 82.76,
-      "change": -10,
-      "changePercent": -10.78,
+      "value": 83.04,
+      "change": -9.72,
+      "changePercent": -10.48,
       "previousClose": 92.76,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
-        {
-          "date": "2026-11-11",
-          "close": 92.76
-        },
         {
           "date": "2026-11-12",
           "close": 95.82
@@ -5977,23 +5973,19 @@
         },
         {
           "date": "2026-12-11",
-          "close": 82.76
+          "close": 84.77
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 4,
-      "change": 0.79,
-      "changePercent": 24.51,
+      "value": 3.97,
+      "change": 0.76,
+      "changePercent": 23.51,
       "previousClose": 3.22,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "history": [
-        {
-          "date": "2026-11-11",
-          "close": 3.21
-        },
         {
           "date": "2026-11-12",
           "close": 3.34
@@ -6076,7 +6068,7 @@
         },
         {
           "date": "2026-12-11",
-          "close": 4
+          "close": 3.97
         }
       ],
       "name": "Natural Gas",
@@ -6166,7 +6158,7 @@
     "change": -278.4,
     "changePercent": -3.04,
     "previousClose": 9153.2,
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "history": [
       {
         "date": "2026-11-10",
@@ -6255,6 +6247,10 @@
       {
         "date": "2026-12-09",
         "close": 9096.5
+      },
+      {
+        "date": "2026-12-10",
+        "close": 8874.8
       },
       {
         "date": "2026-12-11",
@@ -6650,6 +6646,10 @@
           "close": 172
         },
         {
+          "date": "2026-12-10",
+          "close": 167.19
+        },
+        {
           "date": "2026-12-11",
           "close": 167.19
         }
@@ -6752,6 +6752,10 @@
         {
           "date": "2026-12-09",
           "close": 38.01
+        },
+        {
+          "date": "2026-12-10",
+          "close": 36.72
         },
         {
           "date": "2026-12-11",
@@ -6858,6 +6862,10 @@
           "close": 40.1
         },
         {
+          "date": "2026-12-10",
+          "close": 38.72
+        },
+        {
           "date": "2026-12-11",
           "close": 38.72
         }
@@ -6960,6 +6968,10 @@
         {
           "date": "2026-12-09",
           "close": 36.75
+        },
+        {
+          "date": "2026-12-10",
+          "close": 35.59
         },
         {
           "date": "2026-12-11",
@@ -7068,6 +7080,10 @@
           "close": 58.57
         },
         {
+          "date": "2026-12-10",
+          "close": 56.1
+        },
+        {
           "date": "2026-12-11",
           "close": 56.1
         }
@@ -7170,6 +7186,10 @@
         {
           "date": "2026-12-09",
           "close": 152.05
+        },
+        {
+          "date": "2026-12-10",
+          "close": 146.92
         },
         {
           "date": "2026-12-11",
@@ -7276,6 +7296,10 @@
           "close": 14.28
         },
         {
+          "date": "2026-12-10",
+          "close": 13.69
+        },
+        {
           "date": "2026-12-11",
           "close": 13.69
         }
@@ -7380,6 +7404,10 @@
           "close": 33.67
         },
         {
+          "date": "2026-12-10",
+          "close": 33.22
+        },
+        {
           "date": "2026-12-11",
           "close": 33.22
         }
@@ -7389,21 +7417,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3715.8,
-      "change": -284.7,
-      "changePercent": -7.12
+      "price": 3743.7,
+      "change": -256.8,
+      "changePercent": -6.42
     },
     {
       "name": "Silver",
-      "price": 43.01,
-      "change": -8.88,
-      "changePercent": -17.11
+      "price": 43.68,
+      "change": -8.2,
+      "changePercent": -15.8
     },
     {
       "name": "Copper",
-      "price": 5.44,
-      "change": -0.83,
-      "changePercent": -13.29
+      "price": 5.46,
+      "change": -0.81,
+      "changePercent": -12.91
     }
   ],
   "housing": {
@@ -7746,6 +7774,13 @@
       "source": "SMH"
     },
     {
+      "title": "Joshua credited for victorious strategy in 'boring' win over Fury",
+      "link": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448",
+      "snippet": "",
+      "pubDate": "Fri, 11 Dec 2026 22:56:01 +0000",
+      "source": "ABC"
+    },
+    {
       "title": "ASX Runners of the Week: Step One, Tartana, Middle Island &amp; Excite",
       "link": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-step-one-tartana-middle-island-and-excite-20261211-p61lv1.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "The Bulls N’ Bears ASX Runner of the Week is… Step One Clothing, which nearly doubled after flagging a sharp jump in first-half earnings on the back of improved margins.",
@@ -7767,17 +7802,24 @@
       "source": "SMH"
     },
     {
+      "title": "Perth Bears CEO says sacking coach Mal Meninga never considered",
+      "link": "https://www.abc.net.au/news/2026-12-12/perth-bears-ceo-says-sacking-coach-mal-meninga-never-considered/107492814",
+      "snippet": "",
+      "pubDate": "Sat, 12 Dec 2026 05:14:52 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Woolworths restores Everyday Rewards spending as political fight erupts over hacking",
+      "link": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The Woolworths website is still down, but the company is hitting milestones as it works to restore its supply chain from the fallout of a cyberattack over a week ago.",
+      "pubDate": "Sat, 12 Dec 2026 14:24:50 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "New Zealand edges ahead in Perth with the energy and intent Australia lacks",
       "link": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434",
       "snippet": "",
       "pubDate": "Fri, 11 Dec 2026 10:45:50 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer",
-      "link": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-quick-hits/107490740",
-      "snippet": "",
-      "pubDate": "Fri, 11 Dec 2026 10:19:47 +0000",
       "source": "ABC"
     },
     {
@@ -7795,31 +7837,17 @@
       "source": "SMH"
     },
     {
-      "title": "David Jones joins list of hacked businesses as Woolworths and rivals race to tackle empty shelves",
-      "link": "https://www.smh.com.au/business/companies/how-woolworths-and-rivals-are-racing-to-stock-up-as-shelves-empty-out-20261211-p61luk.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Bare shelves greeted shoppers at numerous Woolworths locations visited by this masthead on Friday, but retailers and suppliers are taking emergency measures to keep Australians fed.",
-      "pubDate": "Fri, 11 Dec 2026 19:48:40 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "Paine keen for sandpaper forum after public slings get no closer to truth",
-      "link": "https://www.abc.net.au/news/2026-12-11/tim-paine-sandpaper-private-forum-cricket-australia/107490148",
+      "title": "Live: Clayton dismissed after 50 as Aussies fight hard in Perth",
+      "link": "https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508",
       "snippet": "",
-      "pubDate": "Fri, 11 Dec 2026 04:30:28 +0000",
+      "pubDate": "Sat, 12 Dec 2026 01:53:13 +0000",
       "source": "ABC"
     },
     {
-      "title": "Rocchiccioli gives Australia late boost as NZ grabs first-innings lead",
-      "link": "https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984",
+      "title": "Mixed response to Winter's 'principled' stand over Hobart stadium rising cost",
+      "link": "https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444",
       "snippet": "",
-      "pubDate": "Fri, 11 Dec 2026 01:53:57 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Krueger a 'nightmare opponent' for darts number 2 at world titles",
-      "link": "https://www.abc.net.au/news/2026-12-11/fred-krueger-nightmare-opponent-darts-number-two-world-titles/107488340",
-      "snippet": "",
-      "pubDate": "Fri, 11 Dec 2026 00:59:05 +0000",
+      "pubDate": "Fri, 11 Dec 2026 21:15:03 +0000",
       "source": "ABC"
     }
   ]
