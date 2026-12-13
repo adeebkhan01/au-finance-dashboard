@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-13T04:46:28.151Z",
+  "fetchedAt": "2026-12-13T22:03:21.735Z",
   "fx": {
     "audusd": {
       "value": 0.65,
-      "change": -0.03,
-      "changePercent": -5.01,
+      "change": -0.04,
+      "changePercent": -5.09,
       "previousClose": 0.69,
       "asOf": "2026-12-13",
       "history": [
@@ -2238,9 +2238,9 @@
       ]
     },
     "audcny": {
-      "value": 4.35,
-      "change": -0.24,
-      "changePercent": -5.13,
+      "value": 4.36,
+      "change": -0.23,
+      "changePercent": -4.92,
       "previousClose": 4.58,
       "asOf": "2026-12-13",
       "history": [
@@ -2338,7 +2338,7 @@
         },
         {
           "date": "2026-12-13",
-          "close": 4.35
+          "close": 4.36
         }
       ],
       "label": "AUD/CNY",
@@ -2607,7 +2607,7 @@
         },
         {
           "date": "2026-12-13",
-          "close": 4.35
+          "close": 4.36
         }
       ],
       "h6m": [
@@ -2721,7 +2721,7 @@
         },
         {
           "date": "2026-12-13",
-          "close": 4.35
+          "close": 4.36
         }
       ],
       "h3y": [
@@ -3355,14 +3355,14 @@
         },
         {
           "date": "2026-12-13",
-          "close": 4.35
+          "close": 4.36
         }
       ]
     },
     "audjpy": {
-      "value": 105.29,
-      "change": -3.73,
-      "changePercent": -3.43,
+      "value": 105.02,
+      "change": -4,
+      "changePercent": -3.67,
       "previousClose": 109.02,
       "asOf": "2026-12-13",
       "history": [
@@ -3457,6 +3457,10 @@
         {
           "date": "2026-12-11",
           "close": 104.89
+        },
+        {
+          "date": "2026-12-13",
+          "close": 105.02
         }
       ],
       "label": "AUD/JPY",
@@ -3722,6 +3726,10 @@
         {
           "date": "2026-12-11",
           "close": 104.89
+        },
+        {
+          "date": "2026-12-13",
+          "close": 105.02
         }
       ],
       "h6m": [
@@ -3834,8 +3842,8 @@
           "close": 104.89
         },
         {
-          "date": "2026-12-11",
-          "close": 105.29
+          "date": "2026-12-13",
+          "close": 105.02
         }
       ],
       "h3y": [
@@ -4468,16 +4476,16 @@
           "close": 104.89
         },
         {
-          "date": "2026-12-11",
-          "close": 105.29
+          "date": "2026-12-13",
+          "close": 105.02
         }
       ]
     }
   },
   "audusd": {
     "value": 0.65,
-    "change": -0.03,
-    "changePercent": -5.01,
+    "change": -0.04,
+    "changePercent": -5.09,
     "previousClose": 0.69,
     "asOf": "2026-12-13",
     "history": [
@@ -5791,15 +5799,11 @@
   "energy": {
     "wti": {
       "value": 77.2,
-      "change": -9.33,
-      "changePercent": -10.78,
-      "previousClose": 86.53,
+      "change": -11.36,
+      "changePercent": -12.83,
+      "previousClose": 88.56,
       "asOf": "2026-12-13",
       "history": [
-        {
-          "date": "2026-11-12",
-          "close": 88.74
-        },
         {
           "date": "2026-11-13",
           "close": 88.56
@@ -5886,15 +5890,11 @@
     },
     "brent": {
       "value": 83.04,
-      "change": -9.72,
-      "changePercent": -10.48,
-      "previousClose": 92.76,
+      "change": -12.8,
+      "changePercent": -13.36,
+      "previousClose": 95.84,
       "asOf": "2026-12-13",
       "history": [
-        {
-          "date": "2026-11-12",
-          "close": 95.82
-        },
         {
           "date": "2026-11-13",
           "close": 95.84
@@ -5973,7 +5973,7 @@
         },
         {
           "date": "2026-12-11",
-          "close": 84.77
+          "close": 83.04
         }
       ],
       "name": "Brent Crude",
@@ -5981,15 +5981,11 @@
     },
     "gas": {
       "value": 3.97,
-      "change": 0.76,
-      "changePercent": 23.51,
-      "previousClose": 3.22,
+      "change": 0.74,
+      "changePercent": 22.94,
+      "previousClose": 3.23,
       "asOf": "2026-12-13",
       "history": [
-        {
-          "date": "2026-11-12",
-          "close": 3.34
-        },
         {
           "date": "2026-11-13",
           "close": 3.23
@@ -7418,20 +7414,20 @@
     {
       "name": "Gold",
       "price": 3743.7,
-      "change": -256.8,
-      "changePercent": -6.42
+      "change": -142.6,
+      "changePercent": -3.67
     },
     {
       "name": "Silver",
       "price": 43.68,
-      "change": -8.2,
-      "changePercent": -15.8
+      "change": -5.35,
+      "changePercent": -10.91
     },
     {
       "name": "Copper",
       "price": 5.46,
-      "change": -0.81,
-      "changePercent": -12.91
+      "change": -0.62,
+      "changePercent": -10.13
     }
   ],
   "housing": {
@@ -7767,6 +7763,13 @@
   ],
   "news": [
     {
+      "title": "ASX eyes gains as Wall Street stops the bleeding; Oil prices slump",
+      "link": "https://www.smh.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The US stock market held firmer on Friday in New York following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of AI data centres.",
+      "pubDate": "Mon, 14 Dec 2026 05:20:43 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "The tech bros are coming for our jobs. And we’re encouraging them with a perverse incentive",
       "link": "https://www.smh.com.au/business/workplace/the-tech-bros-are-coming-for-our-jobs-and-we-re-encouraging-them-with-a-perverse-incentive-20261213-p61ijx.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "As the Arab Spring taught us, driving a generation into unemployment is dangerous for the whole of society.",
@@ -7774,17 +7777,24 @@
       "source": "SMH"
     },
     {
-      "title": "ASX Runners of the Week: Step One, Tartana, Middle Island &amp; Excite",
-      "link": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-step-one-tartana-middle-island-and-excite-20261211-p61lv1.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The Bulls N’ Bears ASX Runner of the Week is… Step One Clothing, which nearly doubled after flagging a sharp jump in first-half earnings on the back of improved margins.",
-      "pubDate": "Fri, 11 Dec 2026 17:09:20 +1100",
+      "title": "Will customers punish Woolies over the hacking crisis? Probably not",
+      "link": "https://www.smh.com.au/business/companies/will-customers-punish-woolies-over-the-hacking-crisis-probably-not-20261214-p61lo0.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The saga has dominated the news cycle for a week and grabbed headlines overseas. But the sharemarket is viewing the crisis less dramatically than the media.",
+      "pubDate": "Mon, 14 Dec 2026 05:00:00 +1100",
       "source": "SMH"
     },
     {
-      "title": "‘We are under attack’: Albanese urged to strike AI deal with Trump after wave of cyber breaches",
-      "link": "https://www.smh.com.au/business/companies/cyberattacks-hitting-economy-as-woolworths-flags-thin-stock-20261211-p61llp.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "At least 15 Australian businesses have been hit by cyberattacks in the past fortnight, including Woolworths, Bunnings, NAB and foreign exchange company OFX.",
-      "pubDate": "Fri, 11 Dec 2026 16:43:29 +1100",
+      "title": "Aussie misses maiden European Tour win as Frenchman hits eagle on last hole",
+      "link": "https://www.abc.net.au/news/2026-12-14/austin-bautista-ties-for-second-at-european-tour-mauritius-open/107495228",
+      "snippet": "",
+      "pubDate": "Sun, 13 Dec 2026 20:06:07 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Cost of living crisis? Queensland, NZ, Bali top list for Christmas travel rush",
+      "link": "https://www.smh.com.au/business/consumer-affairs/cost-of-living-crisis-queensland-nz-bali-top-list-for-christmas-travel-rush-20261214-p61lhk.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Faced with concern about the economic outlook and prices next year, some Australians are doing their travelling now.",
+      "pubDate": "Mon, 14 Dec 2026 05:00:00 +1100",
       "source": "SMH"
     },
     {
@@ -7795,60 +7805,46 @@
       "source": "SMH"
     },
     {
-      "title": "Matildas ace shines for Chelsea in Women's Super League",
-      "link": "https://www.abc.net.au/news/2026-12-13/football-womens-super-league-chelsea-ellie-carpenter-london-city/107494004",
+      "title": "Tszyu cleared of brain damage as boxing world split on his future",
+      "link": "https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430",
       "snippet": "",
-      "pubDate": "Sun, 13 Dec 2026 01:50:46 +0000",
+      "pubDate": "Sun, 13 Dec 2026 21:53:26 +0000",
       "source": "ABC"
     },
     {
-      "title": "Australian shares suffer $75b wipeout as AI fears mount",
-      "link": "https://www.smh.com.au/business/markets/asx-set-to-fall-wall-street-tumbles-on-inflation-report-20261211-p61lk7.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Australian shares have suffered their worst session since early March as cracks in the artificial intelligence boom continue to surface.",
-      "pubDate": "Fri, 11 Dec 2026 17:51:14 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "How Kai went from sudden paralysis to world champ shredder",
-      "link": "https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446",
+      "title": "Man United loses to bottom-placed Palace as horror EPL season continues",
+      "link": "https://www.abc.net.au/news/2026-12-14/manchester-united-lose-crystal-palace-in-english-premier-league/107495318",
       "snippet": "",
-      "pubDate": "Sun, 13 Dec 2026 03:08:16 +0000",
+      "pubDate": "Sun, 13 Dec 2026 21:15:37 +0000",
       "source": "ABC"
     },
     {
-      "title": "Live: Green falls in the shadows of lunch as Black Caps dream of famous win",
-      "link": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002",
+      "title": "Emotional Wilson fulfils promise to dad as he claims world title",
+      "link": "https://www.abc.net.au/news/2026-12-14/liam-wilson-wba-super-featherweight-world-title/107495230",
       "snippet": "",
-      "pubDate": "Sun, 13 Dec 2026 01:52:25 +0000",
+      "pubDate": "Sun, 13 Dec 2026 20:04:13 +0000",
       "source": "ABC"
     },
     {
-      "title": "Live: Tszyu and Lara set to enter ring as world title goes on the line",
-      "link": "https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344",
+      "title": "Spinner Rocchiccioli's Test summer ends in injury heartbreak",
+      "link": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548",
       "snippet": "",
-      "pubDate": "Sun, 13 Dec 2026 00:46:41 +0000",
+      "pubDate": "Sun, 13 Dec 2026 09:11:48 +0000",
       "source": "ABC"
     },
     {
-      "title": "‘The Terminator’ is about to shake up Hollywood",
-      "link": "https://www.smh.com.au/business/companies/the-terminator-is-about-to-shake-up-hollywood-20261213-p61k90.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Ynon Kreiz estimates his lifetime consumption of alcohol at less than a glass and has never smoked a cigarette. Now he is bringing that discipline to one of the biggest media companies in the world.",
-      "pubDate": "Sun, 13 Dec 2026 09:30:00 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "Big Bash season launches in India as Scorchers down Renegades",
-      "link": "https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784",
+      "title": "Quick hits: Carey's exploding bat and Cummins's 150",
+      "link": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-quick-hits/107494200",
       "snippet": "",
-      "pubDate": "Sat, 12 Dec 2026 20:32:03 +0000",
+      "pubDate": "Sun, 13 Dec 2026 09:02:04 +0000",
       "source": "ABC"
     },
     {
-      "title": "Woolworths running on Google Sheets as Rewards return",
-      "link": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The Woolworths website remains down, and the company has resorted to manual workarounds as it restores its supply chain after the cyberattack over a week ago.",
-      "pubDate": "Sun, 13 Dec 2026 05:03:50 +1100",
-      "source": "SMH"
+      "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
+      "link": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
+      "snippet": "",
+      "pubDate": "Sun, 13 Dec 2026 08:55:15 +0000",
+      "source": "ABC"
     }
   ]
 }
