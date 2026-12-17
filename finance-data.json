@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-17T13:37:29.607Z",
+  "fetchedAt": "2026-12-17T22:21:54.832Z",
   "fx": {
     "audusd": {
       "value": 0.64,
       "change": -0.03,
-      "changePercent": -4.51,
+      "changePercent": -4.3,
       "previousClose": 0.67,
       "asOf": "2026-12-17",
       "history": [
@@ -1126,7 +1126,7 @@
     "audeur": {
       "value": 0.6,
       "change": -0.01,
-      "changePercent": -1.99,
+      "changePercent": -1.89,
       "previousClose": 0.61,
       "asOf": "2026-12-17",
       "history": [
@@ -2246,9 +2246,9 @@
       ]
     },
     "audcny": {
-      "value": 4.3,
-      "change": -0.19,
-      "changePercent": -4.24,
+      "value": 4.32,
+      "change": -0.17,
+      "changePercent": -3.73,
       "previousClose": 4.49,
       "asOf": "2026-12-17",
       "history": [
@@ -2342,7 +2342,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 4.3
+          "close": 4.32
         }
       ],
       "label": "AUD/CNY",
@@ -2611,7 +2611,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 4.3
+          "close": 4.32
         }
       ],
       "h6m": [
@@ -2725,7 +2725,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 4.3
+          "close": 4.32
         }
       ],
       "h3y": [
@@ -3363,14 +3363,14 @@
         },
         {
           "date": "2026-12-17",
-          "close": 4.3
+          "close": 4.32
         }
       ]
     },
     "audjpy": {
-      "value": 103.69,
-      "change": -3.77,
-      "changePercent": -3.51,
+      "value": 104.07,
+      "change": -3.39,
+      "changePercent": -3.15,
       "previousClose": 107.46,
       "asOf": "2026-12-17",
       "history": [
@@ -3464,7 +3464,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 103.69
+          "close": 104.07
         }
       ],
       "label": "AUD/JPY",
@@ -3733,7 +3733,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 103.69
+          "close": 104.07
         }
       ],
       "h6m": [
@@ -3847,7 +3847,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 103.69
+          "close": 104.07
         }
       ],
       "h3y": [
@@ -4485,7 +4485,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 103.69
+          "close": 104.07
         }
       ]
     }
@@ -4493,7 +4493,7 @@
   "audusd": {
     "value": 0.64,
     "change": -0.03,
-    "changePercent": -4.51,
+    "changePercent": -4.3,
     "previousClose": 0.67,
     "asOf": "2026-12-17",
     "history": [
@@ -5806,9 +5806,9 @@
   },
   "energy": {
     "wti": {
-      "value": 80.55,
-      "change": -5.46,
-      "changePercent": -6.35,
+      "value": 80.64,
+      "change": -5.37,
+      "changePercent": -6.24,
       "previousClose": 86.01,
       "asOf": "2026-12-17",
       "history": [
@@ -5898,16 +5898,16 @@
         },
         {
           "date": "2026-12-17",
-          "close": 80.55
+          "close": 80.64
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 87.04,
-      "change": -6.1,
-      "changePercent": -6.55,
+      "value": 87.46,
+      "change": -5.68,
+      "changePercent": -6.1,
       "previousClose": 93.14,
       "asOf": "2026-12-17",
       "history": [
@@ -5997,16 +5997,16 @@
         },
         {
           "date": "2026-12-17",
-          "close": 87.04
+          "close": 87.46
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.75,
-      "change": 0.54,
-      "changePercent": 16.86,
+      "value": 3.63,
+      "change": 0.42,
+      "changePercent": 13.15,
       "previousClose": 3.21,
       "asOf": "2026-12-17",
       "history": [
@@ -6096,7 +6096,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 3.75
+          "close": 3.63
         }
       ],
       "name": "Natural Gas",
@@ -6670,6 +6670,10 @@
           "close": 157.35
         },
         {
+          "date": "2026-12-16",
+          "close": 154.43
+        },
+        {
           "date": "2026-12-17",
           "close": 154.43
         }
@@ -6772,6 +6776,10 @@
         {
           "date": "2026-12-15",
           "close": 34.91
+        },
+        {
+          "date": "2026-12-16",
+          "close": 34.39
         },
         {
           "date": "2026-12-17",
@@ -6878,6 +6886,10 @@
           "close": 36.81
         },
         {
+          "date": "2026-12-16",
+          "close": 36.69
+        },
+        {
           "date": "2026-12-17",
           "close": 36.69
         }
@@ -6980,6 +6992,10 @@
         {
           "date": "2026-12-15",
           "close": 32.86
+        },
+        {
+          "date": "2026-12-16",
+          "close": 32.44
         },
         {
           "date": "2026-12-17",
@@ -7088,6 +7104,10 @@
           "close": 55.43
         },
         {
+          "date": "2026-12-16",
+          "close": 56.33
+        },
+        {
           "date": "2026-12-17",
           "close": 56.33
         }
@@ -7190,6 +7210,10 @@
         {
           "date": "2026-12-15",
           "close": 146.56
+        },
+        {
+          "date": "2026-12-16",
+          "close": 145.92
         },
         {
           "date": "2026-12-17",
@@ -7296,6 +7320,10 @@
           "close": 13.64
         },
         {
+          "date": "2026-12-16",
+          "close": 13.6
+        },
+        {
           "date": "2026-12-17",
           "close": 13.6
         }
@@ -7400,6 +7428,10 @@
           "close": 31.22
         },
         {
+          "date": "2026-12-16",
+          "close": 31.5
+        },
+        {
           "date": "2026-12-17",
           "close": 31.5
         }
@@ -7409,21 +7441,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3710.8,
-      "change": -153.4,
-      "changePercent": -3.97
+      "price": 3714.2,
+      "change": -150,
+      "changePercent": -3.88
     },
     {
       "name": "Silver",
-      "price": 43.96,
-      "change": -3.33,
-      "changePercent": -7.05
+      "price": 43.61,
+      "change": -3.68,
+      "changePercent": -7.78
     },
     {
       "name": "Copper",
-      "price": 5.48,
-      "change": -0.5,
-      "changePercent": -8.33
+      "price": 5.49,
+      "change": -0.49,
+      "changePercent": -8.18
     }
   ],
   "housing": {
@@ -7759,10 +7791,31 @@
   ],
   "news": [
     {
+      "title": "Cyberattacks can push prices in both directions. It will probably be up",
+      "link": "https://www.smh.com.au/business/the-economy/cyberattacks-can-push-prices-in-both-directions-it-will-probably-be-up-20261218-p61mr0.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The recent advent calendar of hacks shows Santa might be delivering a present for the Reserve Bank … just not in the way most of us want.",
+      "pubDate": "Fri, 18 Dec 2026 05:00:00 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "A locked door, a triple bankrupt and the $100m housing charity",
+      "link": "https://www.smh.com.au/business/companies/a-locked-door-a-triple-bankrupt-and-the-100m-housing-charity-20261218-p61n8c.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The Sunrise Foundation’s property empire extends from Sydney to apartments in the Melbourne suburbs of Albert Park and Hawthorn East, as well as a smattering of properties in Queensland and Perth.",
+      "pubDate": "Fri, 18 Dec 2026 05:00:00 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "Orbit wraps up partner-funded NSW copper-gold porphyry hunt",
       "link": "https://www.smh.com.au/business/companies/orbit-wraps-up-partner-funded-nsw-copper-gold-porphyry-hunt-20261217-p61nbx.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "Orbit Resources has wrapped up partner-funded drilling at its Goodrich copper-gold prospect in NSW, testing extensions to July’s porphyry discovery.",
       "pubDate": "Thu, 17 Dec 2026 15:00:09 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "ASX set to jump as Wall Street rockets higher",
+      "link": "https://www.smh.com.au/business/markets/asx-set-to-jump-wall-street-surges-as-ai-stocks-rally-again-20261218-p61nfn.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Wall Street rocketed higher as Nvidia and other stocks tied to the artificial intelligence boom kept rallying.",
+      "pubDate": "Fri, 18 Dec 2026 08:25:31 +1100",
       "source": "SMH"
     },
     {
@@ -7780,20 +7833,6 @@
       "source": "SMH"
     },
     {
-      "title": "Auric unveils $441M earnings blueprint for WA gold hub",
-      "link": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Auric Mining has mapped out a pathway to standalone WA gold production, with a new 155,400-ounce ore reserve underpinning a forecast EBITDA of $441M.",
-      "pubDate": "Thu, 17 Dec 2026 14:31:31 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "84m gold hit in SA hints at copper-gold giant for Broken Hill",
-      "link": "https://www.smh.com.au/business/companies/84m-gold-hit-in-sa-hints-at-copper-gold-giant-for-broken-hill-20261217-p61nb2.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Broken Hill Gold has confirmed significant gold from the first assays at its Icebreaker discovery in SA, hitting an 83.7m intercept at 0.8 g/t gold, with copper assays pending.",
-      "pubDate": "Thu, 17 Dec 2026 14:04:15 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "Gateway nails high-grade gold in WA discovery step-out",
       "link": "https://www.smh.com.au/business/companies/gateway-nails-high-grade-gold-in-wa-discovery-step-out-20261217-p61ndd.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "Gateway Mining has hit thick, high-grade gold in a step-out hole at its Cowza prospect in WA, firming up a new geological model for the emerging Yandal discovery.",
@@ -7801,45 +7840,38 @@
       "source": "SMH"
     },
     {
+      "title": "Mariners captain says women's side 'left for dead' after club sale",
+      "link": "https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104",
+      "snippet": "",
+      "pubDate": "Thu, 17 Dec 2026 20:14:44 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
+      "link": "https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956",
+      "snippet": "",
+      "pubDate": "Thu, 17 Dec 2026 20:08:14 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Aussies back 'freak of nature' Starc against NZ despite injury scare",
+      "link": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876",
+      "snippet": "",
+      "pubDate": "Thu, 17 Dec 2026 19:38:45 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "‘Like a slot machine’: TikTok fined $3 billion by EU over addictive design",
+      "link": "https://www.smh.com.au/business/companies/like-a-slot-machine-tiktok-fined-3-billion-by-eu-over-addictive-design-20261218-p61nfd.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "TikTok has until May to submit its plan on changes, or else face “periodic penalty payments”. The company said it would appeal.",
+      "pubDate": "Fri, 18 Dec 2026 00:45:16 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
       "link": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
       "snippet": "",
       "pubDate": "Thu, 17 Dec 2026 08:47:14 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire",
-      "link": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074",
-      "snippet": "",
-      "pubDate": "Thu, 17 Dec 2026 08:02:28 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Mitch Marsh and others facing lifetime ban from IPL",
-      "link": "https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986",
-      "snippet": "",
-      "pubDate": "Thu, 17 Dec 2026 06:58:30 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Delivery vehicle nearly struck by landing Jetstar plane",
-      "link": "https://www.smh.com.au/business/companies/delivery-vehicle-nearly-struck-by-landing-jetstar-plane-20261217-p61n9t.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The incident, involving a plane with 179 passengers, at RAAF Base Townsville in Queensland remains under investigation.",
-      "pubDate": "Thu, 17 Dec 2026 14:55:27 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "Larvotto tees up NSW resource boost with high-grade tungsten hits",
-      "link": "https://www.smh.com.au/business/companies/larvotto-tees-up-nsw-resource-boost-with-high-grade-tungsten-hits-20261217-p61nbr.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Larvotto Resources has hit high-grade tungsten in final Clarks Gully assays, including a peak one-metre interval grading 6.03% tungsten oxide, ahead of a resource update.",
-      "pubDate": "Thu, 17 Dec 2026 14:51:49 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "Mitchell Starc limps off as NZ resists again on day one in Adelaide",
-      "link": "https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462",
-      "snippet": "",
-      "pubDate": "Wed, 16 Dec 2026 23:46:36 +0000",
       "source": "ABC"
     }
   ]
