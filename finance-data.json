@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-18T13:10:40.324Z",
+  "fetchedAt": "2026-12-18T22:16:55.107Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.03,
-      "changePercent": -4.01,
+      "changePercent": -4.12,
       "previousClose": 0.67,
       "asOf": "2026-12-18",
       "history": [
@@ -1120,9 +1120,9 @@
       ]
     },
     "audeur": {
-      "value": 0.6,
+      "value": 0.61,
       "change": -0.01,
-      "changePercent": -1.47,
+      "changePercent": -1.24,
       "previousClose": 0.61,
       "asOf": "2026-12-18",
       "history": [
@@ -1216,7 +1216,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 0.6
+          "close": 0.61
         }
       ],
       "label": "AUD/EUR",
@@ -1485,7 +1485,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 0.6
+          "close": 0.61
         }
       ],
       "h6m": [
@@ -1599,7 +1599,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 0.6
+          "close": 0.61
         }
       ],
       "h3y": [
@@ -2233,14 +2233,14 @@
         },
         {
           "date": "2026-12-18",
-          "close": 0.6
+          "close": 0.61
         }
       ]
     },
     "audcny": {
-      "value": 4.32,
-      "change": -0.17,
-      "changePercent": -3.76,
+      "value": 4.33,
+      "change": -0.16,
+      "changePercent": -3.55,
       "previousClose": 4.49,
       "asOf": "2026-12-18",
       "history": [
@@ -2334,7 +2334,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.32
+          "close": 4.33
         }
       ],
       "label": "AUD/CNY",
@@ -2603,7 +2603,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.32
+          "close": 4.33
         }
       ],
       "h6m": [
@@ -2717,7 +2717,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.32
+          "close": 4.33
         }
       ],
       "h3y": [
@@ -3351,14 +3351,14 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.32
+          "close": 4.33
         }
       ]
     },
     "audjpy": {
-      "value": 104.43,
-      "change": -3.07,
-      "changePercent": -2.86,
+      "value": 104.52,
+      "change": -2.97,
+      "changePercent": -2.77,
       "previousClose": 107.5,
       "asOf": "2026-12-18",
       "history": [
@@ -3452,7 +3452,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.43
+          "close": 104.52
         }
       ],
       "label": "AUD/JPY",
@@ -3721,7 +3721,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.43
+          "close": 104.52
         }
       ],
       "h6m": [
@@ -3835,7 +3835,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.43
+          "close": 104.52
         }
       ],
       "h3y": [
@@ -4469,7 +4469,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.43
+          "close": 104.52
         }
       ]
     }
@@ -4477,7 +4477,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.03,
-    "changePercent": -4.01,
+    "changePercent": -4.12,
     "previousClose": 0.67,
     "asOf": "2026-12-18",
     "history": [
@@ -5786,9 +5786,9 @@
   },
   "energy": {
     "wti": {
-      "value": 80.35,
-      "change": -2.91,
-      "changePercent": -3.5,
+      "value": 81.05,
+      "change": -2.21,
+      "changePercent": -2.65,
       "previousClose": 83.26,
       "asOf": "2026-12-18",
       "history": [
@@ -5878,16 +5878,16 @@
         },
         {
           "date": "2026-12-18",
-          "close": 80.35
+          "close": 81.05
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 87.32,
-      "change": -4.63,
-      "changePercent": -5.04,
+      "value": 88.23,
+      "change": -3.72,
+      "changePercent": -4.05,
       "previousClose": 91.95,
       "asOf": "2026-12-18",
       "history": [
@@ -5977,16 +5977,16 @@
         },
         {
           "date": "2026-12-18",
-          "close": 87.32
+          "close": 88.23
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.53,
-      "change": 0.15,
-      "changePercent": 4.57,
+      "value": 3.57,
+      "change": 0.2,
+      "changePercent": 5.9,
       "previousClose": 3.37,
       "asOf": "2026-12-18",
       "history": [
@@ -6076,7 +6076,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 3.53
+          "close": 3.57
         }
       ],
       "name": "Natural Gas",
@@ -6650,6 +6650,10 @@
           "close": 154.43
         },
         {
+          "date": "2026-12-17",
+          "close": 156.58
+        },
+        {
           "date": "2026-12-18",
           "close": 156.58
         }
@@ -6752,6 +6756,10 @@
         {
           "date": "2026-12-16",
           "close": 34.39
+        },
+        {
+          "date": "2026-12-17",
+          "close": 34.55
         },
         {
           "date": "2026-12-18",
@@ -6858,6 +6866,10 @@
           "close": 36.69
         },
         {
+          "date": "2026-12-17",
+          "close": 36.71
+        },
+        {
           "date": "2026-12-18",
           "close": 36.71
         }
@@ -6960,6 +6972,10 @@
         {
           "date": "2026-12-16",
           "close": 32.44
+        },
+        {
+          "date": "2026-12-17",
+          "close": 32.8
         },
         {
           "date": "2026-12-18",
@@ -7068,6 +7084,10 @@
           "close": 56.33
         },
         {
+          "date": "2026-12-17",
+          "close": 57.37
+        },
+        {
           "date": "2026-12-18",
           "close": 57.37
         }
@@ -7170,6 +7190,10 @@
         {
           "date": "2026-12-16",
           "close": 145.92
+        },
+        {
+          "date": "2026-12-17",
+          "close": 146.85
         },
         {
           "date": "2026-12-18",
@@ -7276,6 +7300,10 @@
           "close": 13.6
         },
         {
+          "date": "2026-12-17",
+          "close": 13.5
+        },
+        {
           "date": "2026-12-18",
           "close": 13.5
         }
@@ -7380,6 +7408,10 @@
           "close": 31.5
         },
         {
+          "date": "2026-12-17",
+          "close": 31.5
+        },
+        {
           "date": "2026-12-18",
           "close": 31.5
         }
@@ -7389,21 +7421,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3674.9,
-      "change": -67,
+      "price": 3675.1,
+      "change": -66.8,
       "changePercent": -1.79
     },
     {
       "name": "Silver",
-      "price": 42.84,
-      "change": -2.16,
-      "changePercent": -4.81
+      "price": 43.11,
+      "change": -1.89,
+      "changePercent": -4.21
     },
     {
       "name": "Copper",
-      "price": 5.45,
-      "change": -0.21,
-      "changePercent": -3.66
+      "price": 5.47,
+      "change": -0.19,
+      "changePercent": -3.43
     }
   ],
   "housing": {
@@ -7767,6 +7799,13 @@
       "source": "SMH"
     },
     {
+      "title": "Bitcoin might really be dead this time",
+      "link": "https://www.smh.com.au/business/markets/bitcoin-might-really-be-dead-this-time-20261219-p61l3k.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Even if the cryptocurrency dream does not end with a spectacular hack, it may be silently snuffed out.",
+      "pubDate": "Sat, 19 Dec 2026 05:00:00 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
       "link": "https://www.smh.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "A single attack on a third-party platform called Yotpo has compromised thousands of companies globally, as AMP data is breached via a separate provider.",
@@ -7774,11 +7813,11 @@
       "source": "SMH"
     },
     {
-      "title": "Aguia fuels Brazilian phosphate growth with $4M funding deal",
-      "link": "https://www.smh.com.au/business/companies/aguia-fuels-brazilian-phosphate-growth-with-4m-funding-deal-20261218-p61njg.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Aguia Resources has struck a $4M royalty-backed working capital deal to accelerate sales of its natural phosphate fertiliser in Brazil.",
-      "pubDate": "Fri, 18 Dec 2026 12:10:47 +1100",
-      "source": "SMH"
+      "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
+      "link": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
+      "snippet": "",
+      "pubDate": "Fri, 18 Dec 2026 20:14:22 +0000",
+      "source": "ABC"
     },
     {
       "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
@@ -7814,13 +7853,6 @@
       "snippet": "",
       "pubDate": "Fri, 18 Dec 2026 05:13:15 +0000",
       "source": "ABC"
-    },
-    {
-      "title": "Cap Raise Crucible: Petra feasts as Santa stuffs brokers’ stockings",
-      "link": "https://www.smh.com.au/business/companies/cap-raise-crucible-petra-feasts-as-santa-stuffs-brokers-stockings-20261218-p61nkr.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Petra Capital feasted on three mining mandates as Christmas came early for ASX brokers, with bumper cash commissions and a sackful of options.",
-      "pubDate": "Fri, 18 Dec 2026 13:52:29 +1100",
-      "source": "SMH"
     }
   ]
 }
