@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-18T05:44:38.967Z",
+  "fetchedAt": "2026-12-18T13:10:40.324Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.03,
-      "changePercent": -3.96,
+      "changePercent": -4.01,
       "previousClose": 0.67,
       "asOf": "2026-12-18",
       "history": [
@@ -1122,7 +1122,7 @@
     "audeur": {
       "value": 0.6,
       "change": -0.01,
-      "changePercent": -1.73,
+      "changePercent": -1.47,
       "previousClose": 0.61,
       "asOf": "2026-12-18",
       "history": [
@@ -2238,9 +2238,9 @@
       ]
     },
     "audcny": {
-      "value": 4.33,
+      "value": 4.32,
       "change": -0.17,
-      "changePercent": -3.71,
+      "changePercent": -3.76,
       "previousClose": 4.49,
       "asOf": "2026-12-18",
       "history": [
@@ -2334,7 +2334,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.33
+          "close": 4.32
         }
       ],
       "label": "AUD/CNY",
@@ -2603,7 +2603,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.33
+          "close": 4.32
         }
       ],
       "h6m": [
@@ -2717,7 +2717,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.33
+          "close": 4.32
         }
       ],
       "h3y": [
@@ -3351,14 +3351,14 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4.33
+          "close": 4.32
         }
       ]
     },
     "audjpy": {
-      "value": 104.06,
-      "change": -3.43,
-      "changePercent": -3.19,
+      "value": 104.43,
+      "change": -3.07,
+      "changePercent": -2.86,
       "previousClose": 107.5,
       "asOf": "2026-12-18",
       "history": [
@@ -3452,7 +3452,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.06
+          "close": 104.43
         }
       ],
       "label": "AUD/JPY",
@@ -3721,7 +3721,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.06
+          "close": 104.43
         }
       ],
       "h6m": [
@@ -3835,7 +3835,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.06
+          "close": 104.43
         }
       ],
       "h3y": [
@@ -4469,7 +4469,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 104.06
+          "close": 104.43
         }
       ]
     }
@@ -4477,7 +4477,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.03,
-    "changePercent": -3.96,
+    "changePercent": -4.01,
     "previousClose": 0.67,
     "asOf": "2026-12-18",
     "history": [
@@ -5786,9 +5786,9 @@
   },
   "energy": {
     "wti": {
-      "value": 80.5,
-      "change": -2.76,
-      "changePercent": -3.31,
+      "value": 80.35,
+      "change": -2.91,
+      "changePercent": -3.5,
       "previousClose": 83.26,
       "asOf": "2026-12-18",
       "history": [
@@ -5878,16 +5878,16 @@
         },
         {
           "date": "2026-12-18",
-          "close": 80.5
+          "close": 80.35
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 87.3,
-      "change": -4.65,
-      "changePercent": -5.06,
+      "value": 87.32,
+      "change": -4.63,
+      "changePercent": -5.04,
       "previousClose": 91.95,
       "asOf": "2026-12-18",
       "history": [
@@ -5977,16 +5977,16 @@
         },
         {
           "date": "2026-12-18",
-          "close": 87.3
+          "close": 87.32
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.63,
-      "change": 0.26,
-      "changePercent": 7.68,
+      "value": 3.53,
+      "change": 0.15,
+      "changePercent": 4.57,
       "previousClose": 3.37,
       "asOf": "2026-12-18",
       "history": [
@@ -6076,7 +6076,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 3.63
+          "close": 3.53
         }
       ],
       "name": "Natural Gas",
@@ -7389,21 +7389,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3692.8,
-      "change": -49.1,
-      "changePercent": -1.31
+      "price": 3674.9,
+      "change": -67,
+      "changePercent": -1.79
     },
     {
       "name": "Silver",
-      "price": 42.89,
-      "change": -2.11,
-      "changePercent": -4.7
+      "price": 42.84,
+      "change": -2.16,
+      "changePercent": -4.81
     },
     {
       "name": "Copper",
       "price": 5.45,
       "change": -0.21,
-      "changePercent": -3.69
+      "changePercent": -3.66
     }
   ],
   "housing": {
@@ -7739,6 +7739,13 @@
   ],
   "news": [
     {
+      "title": "Sharemarket rebounds but ends the week lower",
+      "link": "https://www.smh.com.au/business/markets/asx-set-to-jump-wall-street-surges-as-ai-stocks-rally-again-20261218-p61nfn.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Shares clawed back some of the previous days’ losses, but were down for a second straight week as traders grappled with local economic headwinds.",
+      "pubDate": "Fri, 18 Dec 2026 17:42:48 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "ASX Runners of the Week: Swift TV, Macquarie Tech &amp; Resouro Strategic",
       "link": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-swift-tv-macquarie-tech-and-resouro-strategic-20261218-p61nlq.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "The Bulls N’ Bears ASX Runner of the Week is… Swift TV, after it landed an $11.7 million deal to provide major Wi-Fi infrastructure upgrades for mining giant Rio Tinto.",
@@ -7760,10 +7767,10 @@
       "source": "SMH"
     },
     {
-      "title": "Banks jump, ASX rises after Wall Street rockets higher",
-      "link": "https://www.smh.com.au/business/markets/asx-set-to-jump-wall-street-surges-as-ai-stocks-rally-again-20261218-p61nfn.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Wall Street rocketed higher as Nvidia and other stocks tied to the artificial intelligence boom kept rallying.",
-      "pubDate": "Fri, 18 Dec 2026 10:59:20 +1100",
+      "title": "Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
+      "link": "https://www.smh.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "A single attack on a third-party platform called Yotpo has compromised thousands of companies globally, as AMP data is breached via a separate provider.",
+      "pubDate": "Fri, 18 Dec 2026 18:51:25 +1100",
       "source": "SMH"
     },
     {
@@ -7774,17 +7781,31 @@
       "source": "SMH"
     },
     {
-      "title": "Plugin hack hits Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
-      "link": "https://www.smh.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "A single cyberattack of a third-party platform called Yotpo has compromised the customer data of thousands of companies globally.",
-      "pubDate": "Fri, 18 Dec 2026 14:43:13 +1100",
-      "source": "SMH"
+      "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
+      "link": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038",
+      "snippet": "",
+      "pubDate": "Fri, 18 Dec 2026 09:04:02 +0000",
+      "source": "ABC"
     },
     {
-      "title": "Why the chain that bills itself as the ‘fresh food people’ can no longer guarantee people fresh food",
-      "link": "https://www.smh.com.au/business/companies/why-the-chain-that-bills-itself-as-the-fresh-food-people-can-no-longer-guarantee-people-fresh-food-20261218-p61mjl.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Modern food chains have been optimised for profit and efficiency. Hackers have played havoc with that.",
-      "pubDate": "Fri, 18 Dec 2026 11:50:34 +1100",
+      "title": "Quick hits: Another Smudge spectacular as Latham gives him a life",
+      "link": "https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586",
+      "snippet": "",
+      "pubDate": "Fri, 18 Dec 2026 08:34:08 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Aussie surfer faces off against son's babysitter at Pipe Masters",
+      "link": "https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618",
+      "snippet": "",
+      "pubDate": "Fri, 18 Dec 2026 07:25:20 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Trump has accidentally ushered in the world’s new electric order",
+      "link": "https://www.smh.com.au/business/the-economy/trump-has-accidentally-ushered-in-the-worlds-new-electric-order-20261218-p61mrd.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Donald Trump’s fondness for war has shaken up the global car industry.",
+      "pubDate": "Fri, 18 Dec 2026 18:15:00 +1100",
       "source": "SMH"
     },
     {
@@ -7800,27 +7821,6 @@
       "snippet": "Petra Capital feasted on three mining mandates as Christmas came early for ASX brokers, with bumper cash commissions and a sackful of options.",
       "pubDate": "Fri, 18 Dec 2026 13:52:29 +1100",
       "source": "SMH"
-    },
-    {
-      "title": "Live: Head comes out swinging after Kiwi tail frustrates Australia",
-      "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
-      "snippet": "",
-      "pubDate": "Fri, 18 Dec 2026 00:07:37 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Mariners captain says women's side 'left for dead' after club sale",
-      "link": "https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104",
-      "snippet": "",
-      "pubDate": "Thu, 17 Dec 2026 20:14:44 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
-      "link": "https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956",
-      "snippet": "",
-      "pubDate": "Thu, 17 Dec 2026 20:08:14 +0000",
-      "source": "ABC"
     }
   ]
 }
