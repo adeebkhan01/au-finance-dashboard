@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-21T06:00:52.507Z",
+  "fetchedAt": "2026-12-21T15:56:30.892Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.02,
-      "changePercent": -2.69,
+      "changePercent": -2.48,
       "previousClose": 0.67,
       "asOf": "2026-12-21",
       "history": [
@@ -2224,7 +2224,7 @@
     "audcny": {
       "value": 4.34,
       "change": -0.1,
-      "changePercent": -2.21,
+      "changePercent": -2.25,
       "previousClose": 4.44,
       "asOf": "2026-12-21",
       "history": [
@@ -3332,9 +3332,9 @@
       ]
     },
     "audjpy": {
-      "value": 104.77,
-      "change": -1.52,
-      "changePercent": -1.43,
+      "value": 104.92,
+      "change": -1.37,
+      "changePercent": -1.29,
       "previousClose": 106.3,
       "asOf": "2026-12-21",
       "history": [
@@ -3420,7 +3420,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": 104.77
+          "close": 104.92
         }
       ],
       "label": "AUD/JPY",
@@ -3689,7 +3689,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": 104.78
+          "close": 104.92
         }
       ],
       "h6m": [
@@ -3803,7 +3803,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": 104.78
+          "close": 104.92
         }
       ],
       "h3y": [
@@ -4437,7 +4437,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": 104.77
+          "close": 104.92
         }
       ]
     }
@@ -4445,7 +4445,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.02,
-    "changePercent": -2.69,
+    "changePercent": -2.48,
     "previousClose": 0.67,
     "asOf": "2026-12-21",
     "history": [
@@ -5746,9 +5746,9 @@
   },
   "energy": {
     "wti": {
-      "value": 80.92,
-      "change": -3.06,
-      "changePercent": -3.64,
+      "value": 81.33,
+      "change": -2.65,
+      "changePercent": -3.16,
       "previousClose": 83.98,
       "asOf": "2026-12-21",
       "history": [
@@ -5830,16 +5830,16 @@
         },
         {
           "date": "2026-12-21",
-          "close": 80.92
+          "close": 81.33
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 87.94,
-      "change": -4.63,
-      "changePercent": -5,
+      "value": 88.25,
+      "change": -4.32,
+      "changePercent": -4.67,
       "previousClose": 92.57,
       "asOf": "2026-12-21",
       "history": [
@@ -5921,16 +5921,16 @@
         },
         {
           "date": "2026-12-21",
-          "close": 87.94
+          "close": 88.25
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.51,
-      "change": 0.1,
-      "changePercent": 2.87,
+      "value": 3.45,
+      "change": 0.04,
+      "changePercent": 1.26,
       "previousClose": 3.41,
       "asOf": "2026-12-21",
       "history": [
@@ -6012,7 +6012,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": 3.51
+          "close": 3.45
         }
       ],
       "name": "Natural Gas",
@@ -7253,21 +7253,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3676.8,
-      "change": 161.4,
-      "changePercent": 4.59
+      "price": 3641.5,
+      "change": 126.1,
+      "changePercent": 3.59
     },
     {
       "name": "Silver",
-      "price": 43.27,
-      "change": 2.24,
-      "changePercent": 5.45
+      "price": 42.29,
+      "change": 1.26,
+      "changePercent": 3.06
     },
     {
       "name": "Copper",
-      "price": 5.52,
-      "change": 0.04,
-      "changePercent": 0.82
+      "price": 5.48,
+      "change": 0,
+      "changePercent": 0.02
     }
   ],
   "housing": {
@@ -7603,13 +7603,6 @@
   ],
   "news": [
     {
-      "title": "Advance Metals nails bonanza silver 1km beyond Mexican resource",
-      "link": "https://www.smh.com.au/business/companies/advance-metals-nails-bonanza-silver-1km-beyond-mexican-resource-20261221-p61nyl.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Advance Metals has jagged surface grades of up to 1095g/t silver and 3.8g/t gold 1km beyond its maiden Gavilanes resource in Mexico.",
-      "pubDate": "Mon, 21 Dec 2026 11:50:07 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "TMK Energy finishes year with record-setting Mongolian gas well",
       "link": "https://www.smh.com.au/business/companies/tmk-energy-finishes-year-with-record-setting-mongolian-gas-well-20261221-p61o04.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "TMK Energy’s eighth Mongolian gas well has started flowing within 24 hours of start-up, setting a field record and pointing to the potential for stronger gas flows.",
@@ -7631,6 +7624,13 @@
       "source": "SMH"
     },
     {
+      "title": "Aussie young gun makes NBA return after injury layoff",
+      "link": "https://www.abc.net.au/news/2026-12-21/nba-johnny-furphy-indiana-pacers-los-angeles-clippers/107525394",
+      "snippet": "",
+      "pubDate": "Mon, 21 Dec 2026 06:52:58 +0000",
+      "source": "ABC"
+    },
+    {
       "title": "In the final days of this DJs store, even the mannequins are up for sale",
       "link": "https://www.smh.com.au/business/companies/in-the-final-days-of-this-djs-store-even-the-mannequins-are-up-for-sale-20261221-p61nvy.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "Parramatta has been served by David Jones since 1961. On Sunday, a final weekend shopping rush exposed its current state.",
@@ -7645,6 +7645,34 @@
       "source": "SMH"
     },
     {
+      "title": "New Zealand's Adelaide Test triumph just reward for indomitable spirit",
+      "link": "https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532",
+      "snippet": "",
+      "pubDate": "Mon, 21 Dec 2026 09:19:00 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Quick hits: Green runs into trouble once more and Clayton gives himself out",
+      "link": "https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534",
+      "snippet": "",
+      "pubDate": "Mon, 21 Dec 2026 09:07:44 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "The mystery company behind a record $9.7b heist",
+      "link": "https://www.smh.com.au/business/markets/the-mystery-company-behind-a-record-9-7b-heist-20261221-p61nuc.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Weeks before hackers stole billions from crypto exchange Binance, a little-known start-up published advice on how companies could strengthen their defences against cyberattacks.",
+      "pubDate": "Mon, 21 Dec 2026 18:35:00 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "Grant confirms Storm exit after signing with Titans",
+      "link": "https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608",
+      "snippet": "",
+      "pubDate": "Mon, 21 Dec 2026 07:18:46 +0000",
+      "source": "ABC"
+    },
+    {
       "title": "Warning signs you’ve been hacked – and what to do if you think you’ve been hit",
       "link": "https://www.smh.com.au/business/consumer-affairs/warning-signs-you-ve-been-hacked-and-what-to-do-if-you-think-you-ve-been-hit-20261221-p61nkd.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "Australians are at higher risk of being targeted after a wave of cyberattacks and data breaches recently. Here’s what you can do to protect yourself.",
@@ -7657,34 +7685,6 @@
       "snippet": "Industrial action by pilots who fly the airline’s Airbus A220 planes began on Sunday and is set to last seven days.",
       "pubDate": "Mon, 21 Dec 2026 15:33:56 +1100",
       "source": "SMH"
-    },
-    {
-      "title": "Spinner joins growing Australian Test injury list",
-      "link": "https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838",
-      "snippet": "",
-      "pubDate": "Mon, 21 Dec 2026 01:55:21 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Roosters captain Tedesco signs contract extension",
-      "link": "https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636",
-      "snippet": "",
-      "pubDate": "Mon, 21 Dec 2026 01:13:59 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Live: Aussies pushing for victory as Adelaide Test reaches gripping finale",
-      "link": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
-      "snippet": "",
-      "pubDate": "Mon, 21 Dec 2026 00:00:31 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Greaves's stunning comeback equals best world championship result by female",
-      "link": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924",
-      "snippet": "",
-      "pubDate": "Sun, 20 Dec 2026 22:34:01 +0000",
-      "source": "ABC"
     }
   ]
 }
