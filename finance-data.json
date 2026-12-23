@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-23T06:23:34.476Z",
+  "fetchedAt": "2026-12-23T14:11:27.236Z",
   "fx": {
     "audusd": {
       "value": 0.65,
-      "change": -0.01,
-      "changePercent": -2.23,
+      "change": -0.02,
+      "changePercent": -2.33,
       "previousClose": 0.66,
       "asOf": "2026-12-23",
       "history": [
@@ -2246,9 +2246,9 @@
       ]
     },
     "audcny": {
-      "value": 4.35,
-      "change": -0.08,
-      "changePercent": -1.83,
+      "value": 4.33,
+      "change": -0.1,
+      "changePercent": -2.24,
       "previousClose": 4.43,
       "asOf": "2026-12-23",
       "history": [
@@ -2342,7 +2342,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 4.35
+          "close": 4.33
         }
       ],
       "label": "AUD/CNY",
@@ -2611,7 +2611,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 4.35
+          "close": 4.33
         }
       ],
       "h6m": [
@@ -2725,7 +2725,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 4.35
+          "close": 4.33
         }
       ],
       "h3y": [
@@ -3363,14 +3363,14 @@
         },
         {
           "date": "2026-12-23",
-          "close": 4.35
+          "close": 4.33
         }
       ]
     },
     "audjpy": {
-      "value": 104.9,
-      "change": -0.64,
-      "changePercent": -0.6,
+      "value": 104.94,
+      "change": -0.59,
+      "changePercent": -0.56,
       "previousClose": 105.54,
       "asOf": "2026-12-23",
       "history": [
@@ -3464,7 +3464,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 104.9
+          "close": 104.94
         }
       ],
       "label": "AUD/JPY",
@@ -3733,7 +3733,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 104.9
+          "close": 104.95
         }
       ],
       "h6m": [
@@ -3847,7 +3847,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 104.9
+          "close": 104.95
         }
       ],
       "h3y": [
@@ -4485,15 +4485,15 @@
         },
         {
           "date": "2026-12-23",
-          "close": 104.9
+          "close": 104.95
         }
       ]
     }
   },
   "audusd": {
     "value": 0.65,
-    "change": -0.01,
-    "changePercent": -2.23,
+    "change": -0.02,
+    "changePercent": -2.33,
     "previousClose": 0.66,
     "asOf": "2026-12-23",
     "history": [
@@ -5806,9 +5806,9 @@
   },
   "energy": {
     "wti": {
-      "value": 83.73,
-      "change": 3.56,
-      "changePercent": 4.44,
+      "value": 81.74,
+      "change": 1.57,
+      "changePercent": 1.96,
       "previousClose": 80.17,
       "asOf": "2026-12-23",
       "history": [
@@ -5898,16 +5898,16 @@
         },
         {
           "date": "2026-12-23",
-          "close": 83.73
+          "close": 81.74
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 90.48,
-      "change": 1.11,
-      "changePercent": 1.24,
+      "value": 88.75,
+      "change": -0.62,
+      "changePercent": -0.69,
       "previousClose": 89.37,
       "asOf": "2026-12-23",
       "history": [
@@ -5997,16 +5997,16 @@
         },
         {
           "date": "2026-12-23",
-          "close": 90.48
+          "close": 88.75
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.54,
-      "change": 0.35,
-      "changePercent": 11.12,
+      "value": 3.18,
+      "change": -0.01,
+      "changePercent": -0.16,
       "previousClose": 3.18,
       "asOf": "2026-12-23",
       "history": [
@@ -6096,7 +6096,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 3.54
+          "close": 3.18
         }
       ],
       "name": "Natural Gas",
@@ -7405,21 +7405,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3606.2,
-      "change": -45.2,
-      "changePercent": -1.24
+      "price": 3589.4,
+      "change": -62,
+      "changePercent": -1.7
     },
     {
       "name": "Silver",
-      "price": 41.13,
-      "change": -2.02,
-      "changePercent": -4.67
+      "price": 40.88,
+      "change": -2.27,
+      "changePercent": -5.27
     },
     {
       "name": "Copper",
-      "price": 5.44,
-      "change": -0.19,
-      "changePercent": -3.36
+      "price": 5.42,
+      "change": -0.2,
+      "changePercent": -3.61
     }
   ],
   "housing": {
