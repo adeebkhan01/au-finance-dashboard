@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-24T06:32:34.269Z",
+  "fetchedAt": "2026-12-24T19:05:07.534Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.01,
-      "changePercent": -1.66,
+      "changePercent": -1.69,
       "previousClose": 0.66,
       "asOf": "2026-12-24",
       "history": [
@@ -1126,7 +1126,7 @@
     "audeur": {
       "value": 0.61,
       "change": 0,
-      "changePercent": 0.33,
+      "changePercent": 0.1,
       "previousClose": 0.61,
       "asOf": "2026-12-24",
       "history": [
@@ -2246,9 +2246,9 @@
       ]
     },
     "audcny": {
-      "value": 4.34,
-      "change": -0.07,
-      "changePercent": -1.69,
+      "value": 4.35,
+      "change": -0.06,
+      "changePercent": -1.45,
       "previousClose": 4.42,
       "asOf": "2026-12-24",
       "history": [
@@ -2342,7 +2342,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 4.34
+          "close": 4.35
         }
       ],
       "label": "AUD/CNY",
@@ -2611,7 +2611,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 4.34
+          "close": 4.35
         }
       ],
       "h6m": [
@@ -2725,7 +2725,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 4.34
+          "close": 4.35
         }
       ],
       "h3y": [
@@ -3363,14 +3363,14 @@
         },
         {
           "date": "2026-12-24",
-          "close": 4.34
+          "close": 4.35
         }
       ]
     },
     "audjpy": {
-      "value": 105.49,
-      "change": 0.08,
-      "changePercent": 0.08,
+      "value": 105.48,
+      "change": 0.07,
+      "changePercent": 0.07,
       "previousClose": 105.41,
       "asOf": "2026-12-24",
       "history": [
@@ -3464,7 +3464,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 105.49
+          "close": 105.48
         }
       ],
       "label": "AUD/JPY",
@@ -3733,7 +3733,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 105.49
+          "close": 105.48
         }
       ],
       "h6m": [
@@ -3847,7 +3847,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 105.49
+          "close": 105.48
         }
       ],
       "h3y": [
@@ -4485,7 +4485,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 105.49
+          "close": 105.48
         }
       ]
     }
@@ -4493,7 +4493,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.01,
-    "changePercent": -1.66,
+    "changePercent": -1.69,
     "previousClose": 0.66,
     "asOf": "2026-12-24",
     "history": [
@@ -5806,16 +5806,12 @@
   },
   "energy": {
     "wti": {
-      "value": 80.58,
-      "change": 0.41,
-      "changePercent": 0.51,
-      "previousClose": 80.17,
+      "value": 80.93,
+      "change": -1.12,
+      "changePercent": -1.37,
+      "previousClose": 82.05,
       "asOf": "2026-12-24",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 82.05
-        },
         {
           "date": "2026-11-25",
           "close": 83.68
@@ -5898,23 +5894,19 @@
         },
         {
           "date": "2026-12-24",
-          "close": 80.58
+          "close": 80.93
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 87.46,
-      "change": -1.91,
-      "changePercent": -2.14,
-      "previousClose": 89.37,
+      "value": 88.22,
+      "change": -3.18,
+      "changePercent": -3.48,
+      "previousClose": 91.4,
       "asOf": "2026-12-24",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 91.4
-        },
         {
           "date": "2026-11-25",
           "close": 94.61
@@ -5997,23 +5989,19 @@
         },
         {
           "date": "2026-12-24",
-          "close": 87.46
+          "close": 88.22
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 3.15,
-      "change": -0.03,
-      "changePercent": -0.97,
-      "previousClose": 3.18,
+      "value": 3.13,
+      "change": -0.2,
+      "changePercent": -5.96,
+      "previousClose": 3.32,
       "asOf": "2026-12-24",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 3.32
-        },
         {
           "date": "2026-11-25",
           "close": 3.27
@@ -6096,7 +6084,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 3.15
+          "close": 3.13
         }
       ],
       "name": "Natural Gas",
@@ -6670,6 +6658,10 @@
           "close": 160.47
         },
         {
+          "date": "2026-12-23",
+          "close": 161.1
+        },
+        {
           "date": "2026-12-24",
           "close": 161.1
         }
@@ -6772,6 +6764,10 @@
         {
           "date": "2026-12-22",
           "close": 35.5
+        },
+        {
+          "date": "2026-12-23",
+          "close": 35.87
         },
         {
           "date": "2026-12-24",
@@ -6878,6 +6874,10 @@
           "close": 37.65
         },
         {
+          "date": "2026-12-23",
+          "close": 38.07
+        },
+        {
           "date": "2026-12-24",
           "close": 38.07
         }
@@ -6980,6 +6980,10 @@
         {
           "date": "2026-12-22",
           "close": 33.72
+        },
+        {
+          "date": "2026-12-23",
+          "close": 33.9
         },
         {
           "date": "2026-12-24",
@@ -7088,6 +7092,10 @@
           "close": 57.81
         },
         {
+          "date": "2026-12-23",
+          "close": 58.66
+        },
+        {
           "date": "2026-12-24",
           "close": 58.66
         }
@@ -7190,6 +7198,10 @@
         {
           "date": "2026-12-22",
           "close": 147.82
+        },
+        {
+          "date": "2026-12-23",
+          "close": 149.2
         },
         {
           "date": "2026-12-24",
@@ -7296,6 +7308,10 @@
           "close": 13.52
         },
         {
+          "date": "2026-12-23",
+          "close": 14.4
+        },
+        {
           "date": "2026-12-24",
           "close": 14.4
         }
@@ -7400,6 +7416,10 @@
           "close": 33.29
         },
         {
+          "date": "2026-12-23",
+          "close": 33.09
+        },
+        {
           "date": "2026-12-24",
           "close": 33.09
         }
@@ -7409,21 +7429,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3674,
-      "change": 22.6,
-      "changePercent": 0.62
+      "price": 3646.7,
+      "change": 84.8,
+      "changePercent": 2.38
     },
     {
       "name": "Silver",
-      "price": 42.83,
-      "change": -0.32,
-      "changePercent": -0.75
+      "price": 42.75,
+      "change": 1.99,
+      "changePercent": 4.89
     },
     {
       "name": "Copper",
-      "price": 5.54,
-      "change": -0.09,
-      "changePercent": -1.58
+      "price": 5.51,
+      "change": 0.15,
+      "changePercent": 2.82
     }
   ],
   "housing": {
@@ -7766,24 +7786,10 @@
       "source": "SMH"
     },
     {
-      "title": "Bad news for travellers: Aussie dollar tipped to weaken further in 2027",
-      "link": "https://www.smh.com.au/business/the-economy/bad-news-for-travellers-aussie-dollar-tipped-to-weaken-further-in-2027-20261224-p61mu3.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The exchange rate with the US dollar has lost about 10 per cent since the middle of the year, as markets bet the Reserve Bank will start cutting interest rates in 2027.",
-      "pubDate": "Thu, 24 Dec 2026 06:00:00 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "Trump’s trade war is about to boomerang as new clash with China looms",
       "link": "https://www.smh.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "With America’s inflation high and cracks appearing in the AI boom, the last thing Donald Trump needs heading into 2027 is a new trade confrontation with China. He may not have a choice.",
       "pubDate": "Thu, 24 Dec 2026 13:44:43 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "Spending boomer: How super is supercharging retiree purchasing power",
-      "link": "https://www.smh.com.au/business/the-economy/spending-boomer-how-super-is-supercharging-retiree-purchasing-power-20261224-p61o25.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Living standards in retirement are improving as Australia’s superannuation system matures, a new study finds.",
-      "pubDate": "Thu, 24 Dec 2026 05:00:00 +1100",
       "source": "SMH"
     },
     {
@@ -7801,17 +7807,45 @@
       "source": "SMH"
     },
     {
-      "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
-      "link": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
+      "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
+      "link": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
       "snippet": "",
-      "pubDate": "Wed, 23 Dec 2026 20:26:10 +0000",
+      "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000",
       "source": "ABC"
+    },
+    {
+      "title": "How to watch and follow Australia and New Zealand in the Boxing Day Test",
+      "link": "https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480",
+      "snippet": "",
+      "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Why Lindt cancelled its Christmas party for first time in its 181-year history",
+      "link": "https://www.smh.com.au/business/companies/why-lindt-cancelled-its-christmas-party-for-first-time-in-its-181-year-history-20261225-p61o6b.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "First the annual staff skiing trip was cancelled then the Christmas party was called off. These are frugal times at the Swiss chocolatier.",
+      "pubDate": "Fri, 25 Dec 2026 05:30:00 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "I took up swimming. Here’s how it could help fix me – and the economy",
+      "link": "https://www.smh.com.au/business/the-economy/i-took-up-swimming-here-s-how-it-could-help-fix-me-and-the-economy-20261225-p61og1.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Having to try a new sport this summer has reminded me that if you look for it, economic theory really is all around us – and it can save us a lot of pain.",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 +1100",
+      "source": "SMH"
     },
     {
       "title": "Cummins and Hazlewood pass key training session ahead of Boxing Day",
       "link": "https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142",
       "snippet": "",
       "pubDate": "Thu, 24 Dec 2026 03:34:03 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Modra back behind wheel of same truck involved in tree crash in June",
+      "link": "https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296",
+      "snippet": "",
+      "pubDate": "Thu, 24 Dec 2026 01:21:13 +0000",
       "source": "ABC"
     },
     {
@@ -7822,24 +7856,10 @@
       "source": "ABC"
     },
     {
-      "title": "Foxtel and Kayo’s billionaire owner eyes sale of their parent company",
-      "link": "https://www.smh.com.au/business/companies/foxtel-and-kayo-s-billionaire-owner-eyes-sale-of-their-parent-company-20261224-p61om7.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "British-American billionaire Sir Leonard Blavatnik is looking to offload unprofitable streaming giant DAZN just 18 months after it purchased Foxtel and Kayo from News Corp, according to media reports.",
-      "pubDate": "Thu, 24 Dec 2026 10:06:18 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "Ronaldo penalty helps Postecoglou win another trophy",
       "link": "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
       "snippet": "",
       "pubDate": "Wed, 23 Dec 2026 20:42:08 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Final Aussies knocked out of PDC World Darts Championship",
-      "link": "https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012",
-      "snippet": "",
-      "pubDate": "Wed, 23 Dec 2026 20:03:13 +0000",
       "source": "ABC"
     }
   ]
