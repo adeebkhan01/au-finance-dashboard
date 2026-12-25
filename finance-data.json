@@ -1,17 +1,13 @@
 {
-  "fetchedAt": "2026-12-24T19:05:07.534Z",
+  "fetchedAt": "2026-12-25T06:43:43.125Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.01,
-      "changePercent": -1.69,
+      "changePercent": -1.75,
       "previousClose": 0.66,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 0.66
-        },
         {
           "date": "2026-11-25",
           "close": 0.66
@@ -99,16 +95,16 @@
         {
           "date": "2026-12-24",
           "close": 0.65
+        },
+        {
+          "date": "2026-12-25",
+          "close": 0.65
         }
       ],
       "label": "AUD/USD",
       "symbol": "AUDUSD=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-09-23",
-          "close": 0.7
-        },
         {
           "date": "2026-09-24",
           "close": 0.7
@@ -368,6 +364,10 @@
         {
           "date": "2026-12-24",
           "close": 0.65
+        },
+        {
+          "date": "2026-12-25",
+          "close": 0.65
         }
       ],
       "h6m": [
@@ -480,15 +480,11 @@
           "close": 0.65
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "close": 0.65
         }
       ],
       "h3y": [
-        {
-          "date": "2023-12-18",
-          "close": 0.68
-        },
         {
           "date": "2023-12-25",
           "close": 0.68
@@ -1118,7 +1114,7 @@
           "close": 0.65
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "close": 0.65
         }
       ]
@@ -1126,14 +1122,10 @@
     "audeur": {
       "value": 0.61,
       "change": 0,
-      "changePercent": 0.1,
+      "changePercent": 0.58,
       "previousClose": 0.61,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 0.61
-        },
         {
           "date": "2026-11-25",
           "close": 0.61
@@ -1227,10 +1219,6 @@
       "symbol": "AUDEUR=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-09-23",
-          "close": 0.62
-        },
         {
           "date": "2026-09-24",
           "close": 0.62
@@ -1607,10 +1595,6 @@
         }
       ],
       "h3y": [
-        {
-          "date": "2023-12-18",
-          "close": 0.62
-        },
         {
           "date": "2023-12-25",
           "close": 0.6
@@ -2247,15 +2231,11 @@
     },
     "audcny": {
       "value": 4.35,
-      "change": -0.06,
-      "changePercent": -1.45,
+      "change": -0.07,
+      "changePercent": -1.5,
       "previousClose": 4.42,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 4.42
-        },
         {
           "date": "2026-11-25",
           "close": 4.42
@@ -2342,6 +2322,10 @@
         },
         {
           "date": "2026-12-24",
+          "close": 4.36
+        },
+        {
+          "date": "2026-12-25",
           "close": 4.35
         }
       ],
@@ -2349,10 +2333,6 @@
       "symbol": "AUDCNY=X",
       "dec": 4,
       "h3m": [
-        {
-          "date": "2026-09-23",
-          "close": 4.72
-        },
         {
           "date": "2026-09-24",
           "close": 4.7
@@ -2611,6 +2591,10 @@
         },
         {
           "date": "2026-12-24",
+          "close": 4.36
+        },
+        {
+          "date": "2026-12-25",
           "close": 4.35
         }
       ],
@@ -2724,15 +2708,11 @@
           "close": 4.36
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "close": 4.35
         }
       ],
       "h3y": [
-        {
-          "date": "2023-12-18",
-          "close": 4.79
-        },
         {
           "date": "2023-12-25",
           "close": 4.78
@@ -3362,22 +3342,18 @@
           "close": 4.36
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "close": 4.35
         }
       ]
     },
     "audjpy": {
-      "value": 105.48,
-      "change": 0.07,
-      "changePercent": 0.07,
-      "previousClose": 105.41,
-      "asOf": "2026-12-24",
+      "value": 105.38,
+      "change": -0.26,
+      "changePercent": -0.25,
+      "previousClose": 105.64,
+      "asOf": "2026-12-25",
       "history": [
-        {
-          "date": "2026-11-24",
-          "close": 105.41
-        },
         {
           "date": "2026-11-25",
           "close": 105.64
@@ -3464,17 +3440,17 @@
         },
         {
           "date": "2026-12-24",
-          "close": 105.48
+          "close": 105.2
+        },
+        {
+          "date": "2026-12-25",
+          "close": 105.38
         }
       ],
       "label": "AUD/JPY",
       "symbol": "AUDJPY=X",
       "dec": 2,
       "h3m": [
-        {
-          "date": "2026-09-23",
-          "close": 111.32
-        },
         {
           "date": "2026-09-24",
           "close": 111.25
@@ -3733,7 +3709,11 @@
         },
         {
           "date": "2026-12-24",
-          "close": 105.48
+          "close": 105.2
+        },
+        {
+          "date": "2026-12-25",
+          "close": 105.38
         }
       ],
       "h6m": [
@@ -3843,18 +3823,14 @@
         },
         {
           "date": "2026-12-21",
-          "close": 105.11
+          "close": 105.2
         },
         {
-          "date": "2026-12-24",
-          "close": 105.48
+          "date": "2026-12-25",
+          "close": 105.38
         }
       ],
       "h3y": [
-        {
-          "date": "2023-12-18",
-          "close": 96.85
-        },
         {
           "date": "2023-12-25",
           "close": 95.7
@@ -4481,11 +4457,11 @@
         },
         {
           "date": "2026-12-21",
-          "close": 105.11
+          "close": 105.2
         },
         {
-          "date": "2026-12-24",
-          "close": 105.48
+          "date": "2026-12-25",
+          "close": 105.38
         }
       ]
     }
@@ -4493,14 +4469,10 @@
   "audusd": {
     "value": 0.65,
     "change": -0.01,
-    "changePercent": -1.69,
+    "changePercent": -1.75,
     "previousClose": 0.66,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "history": [
-      {
-        "date": "2026-11-24",
-        "close": 0.66
-      },
       {
         "date": "2026-11-25",
         "close": 0.66
@@ -4588,16 +4560,16 @@
       {
         "date": "2026-12-24",
         "close": 0.65
+      },
+      {
+        "date": "2026-12-25",
+        "close": 0.65
       }
     ],
     "label": "AUD/USD",
     "symbol": "AUDUSD=X",
     "dec": 4,
     "h3m": [
-      {
-        "date": "2026-09-23",
-        "close": 0.7
-      },
       {
         "date": "2026-09-24",
         "close": 0.7
@@ -4857,6 +4829,10 @@
       {
         "date": "2026-12-24",
         "close": 0.65
+      },
+      {
+        "date": "2026-12-25",
+        "close": 0.65
       }
     ],
     "h6m": [
@@ -4969,15 +4945,11 @@
         "close": 0.65
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "close": 0.65
       }
     ],
     "h3y": [
-      {
-        "date": "2023-12-18",
-        "close": 0.68
-      },
       {
         "date": "2023-12-25",
         "close": 0.68
@@ -5607,7 +5579,7 @@
         "close": 0.65
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "close": 0.65
       }
     ]
@@ -5810,7 +5782,7 @@
       "change": -1.12,
       "changePercent": -1.37,
       "previousClose": 82.05,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "history": [
         {
           "date": "2026-11-25",
@@ -5905,7 +5877,7 @@
       "change": -3.18,
       "changePercent": -3.48,
       "previousClose": 91.4,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "history": [
         {
           "date": "2026-11-25",
@@ -5989,7 +5961,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 88.22
+          "close": 90.8
         }
       ],
       "name": "Brent Crude",
@@ -6000,7 +5972,7 @@
       "change": -0.2,
       "changePercent": -5.96,
       "previousClose": 3.32,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "history": [
         {
           "date": "2026-11-25",
@@ -6084,7 +6056,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 3.13
+          "close": 3.44
         }
       ],
       "name": "Natural Gas",
@@ -6174,7 +6146,7 @@
     "change": 300.5,
     "changePercent": 3.44,
     "previousClose": 8726.4,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "history": [
       {
         "date": "2026-11-23",
@@ -6263,6 +6235,10 @@
       {
         "date": "2026-12-22",
         "close": 8968.5
+      },
+      {
+        "date": "2026-12-23",
+        "close": 9026.9
       },
       {
         "date": "2026-12-24",
@@ -7779,20 +7755,6 @@
   ],
   "news": [
     {
-      "title": "ASX delivers Santa rally after Wall Street gains; Fortescue jumps on China deal",
-      "link": "https://www.smh.com.au/business/markets/asx-to-rise-as-tech-rally-boosts-wall-street-us-and-china-extend-trade-truce-20261224-p61olt.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The Australian sharemarket advanced during its shortened Christmas Eve session, following gains on Wall Street as investors cheered an agreement between the US and China to extend their trade truce.",
-      "pubDate": "Thu, 24 Dec 2026 15:56:14 +1100",
-      "source": "SMH"
-    },
-    {
-      "title": "Trump’s trade war is about to boomerang as new clash with China looms",
-      "link": "https://www.smh.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "With America’s inflation high and cracks appearing in the AI boom, the last thing Donald Trump needs heading into 2027 is a new trade confrontation with China. He may not have a choice.",
-      "pubDate": "Thu, 24 Dec 2026 13:44:43 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "Fortescue strikes deal to end iron ore standoff with China",
       "link": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "The clock was ticking for Australia’s third-biggest miner, which warned in October that operations could be affected if it couldn’t reach a deal with its top customer by the end of the year.",
@@ -7800,11 +7762,25 @@
       "source": "SMH"
     },
     {
-      "title": "Forrestania joins WA gold club with first Christmas pour at Edna May",
-      "link": "https://www.smh.com.au/business/companies/forrestania-joins-wa-gold-club-with-first-christmas-pour-at-edna-may-20261224-p61oob.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Forrestania Resources has joined WA’s gold club just in time for Christmas, pouring its first bar at Edna May barely a year after it was a junior explorer.",
-      "pubDate": "Thu, 24 Dec 2026 11:49:09 +1100",
+      "title": "France is about to be taught a very painful lesson",
+      "link": "https://www.smh.com.au/business/the-economy/france-is-about-to-be-taught-a-very-painful-lesson-20261225-p61od2.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The financial alarm bells are ringing louder in Paris and there is no easy way out.",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +1100",
       "source": "SMH"
+    },
+    {
+      "title": "Are we ready for a world without work?",
+      "link": "https://www.smh.com.au/business/the-economy/are-we-ready-for-a-world-without-work-20261225-p61oad.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "If the optimists are right about AI, brace yourselves.",
+      "pubDate": "Fri, 25 Dec 2026 14:00:00 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "Cummins and Hazlewood return for Boxing Day Test",
+      "link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+      "snippet": "",
+      "pubDate": "Thu, 24 Dec 2026 23:13:50 +0000",
+      "source": "ABC"
     },
     {
       "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
@@ -7853,13 +7829,6 @@
       "link": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
       "snippet": "",
       "pubDate": "Thu, 24 Dec 2026 00:38:00 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Ronaldo penalty helps Postecoglou win another trophy",
-      "link": "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
-      "snippet": "",
-      "pubDate": "Wed, 23 Dec 2026 20:42:08 +0000",
       "source": "ABC"
     }
   ]
