@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-27T13:48:39.842Z",
+  "fetchedAt": "2026-12-27T22:33:44.387Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.01,
-      "changePercent": -1.63,
+      "changePercent": -1.75,
       "previousClose": 0.66,
       "asOf": "2026-12-27",
       "history": [
@@ -1118,7 +1118,7 @@
     "audeur": {
       "value": 0.61,
       "change": 0,
-      "changePercent": 0.59,
+      "changePercent": 0.63,
       "previousClose": 0.61,
       "asOf": "2026-12-27",
       "history": [
@@ -1208,6 +1208,10 @@
         },
         {
           "date": "2026-12-24",
+          "close": 0.61
+        },
+        {
+          "date": "2026-12-27",
           "close": 0.61
         }
       ],
@@ -1470,6 +1474,10 @@
         {
           "date": "2026-12-24",
           "close": 0.61
+        },
+        {
+          "date": "2026-12-27",
+          "close": 0.61
         }
       ],
       "h6m": [
@@ -1582,7 +1590,7 @@
           "close": 0.61
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-27",
           "close": 0.61
         }
       ],
@@ -2216,15 +2224,15 @@
           "close": 0.61
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-27",
           "close": 0.61
         }
       ]
     },
     "audcny": {
-      "value": 4.36,
-      "change": -0.06,
-      "changePercent": -1.43,
+      "value": 4.35,
+      "change": -0.08,
+      "changePercent": -1.7,
       "previousClose": 4.42,
       "asOf": "2026-12-27",
       "history": [
@@ -2318,7 +2326,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 4.36
+          "close": 4.35
         }
       ],
       "label": "AUD/CNY",
@@ -2583,7 +2591,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 4.36
+          "close": 4.35
         }
       ],
       "h6m": [
@@ -2697,7 +2705,7 @@
         },
         {
           "date": "2026-12-27",
-          "close": 4.36
+          "close": 4.35
         }
       ],
       "h3y": [
@@ -3331,14 +3339,14 @@
         },
         {
           "date": "2026-12-27",
-          "close": 4.36
+          "close": 4.35
         }
       ]
     },
     "audjpy": {
-      "value": 105.61,
-      "change": -0.03,
-      "changePercent": -0.03,
+      "value": 105.36,
+      "change": -0.28,
+      "changePercent": -0.27,
       "previousClose": 105.64,
       "asOf": "2026-12-27",
       "history": [
@@ -3429,6 +3437,10 @@
         {
           "date": "2026-12-24",
           "close": 105.2
+        },
+        {
+          "date": "2026-12-27",
+          "close": 105.36
         }
       ],
       "label": "AUD/JPY",
@@ -3690,6 +3702,10 @@
         {
           "date": "2026-12-24",
           "close": 105.2
+        },
+        {
+          "date": "2026-12-27",
+          "close": 105.36
         }
       ],
       "h6m": [
@@ -3802,8 +3818,8 @@
           "close": 105.2
         },
         {
-          "date": "2026-12-25",
-          "close": 105.61
+          "date": "2026-12-27",
+          "close": 105.36
         }
       ],
       "h3y": [
@@ -4436,8 +4452,8 @@
           "close": 105.2
         },
         {
-          "date": "2026-12-25",
-          "close": 105.61
+          "date": "2026-12-27",
+          "close": 105.35
         }
       ]
     }
@@ -4445,7 +4461,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.01,
-    "changePercent": -1.63,
+    "changePercent": -1.75,
     "previousClose": 0.66,
     "asOf": "2026-12-27",
     "history": [
@@ -5751,9 +5767,9 @@
   "energy": {
     "wti": {
       "value": 80.63,
-      "change": -3.05,
-      "changePercent": -3.64,
-      "previousClose": 83.68,
+      "change": -2.45,
+      "changePercent": -2.95,
+      "previousClose": 83.08,
       "asOf": "2026-12-27",
       "history": [
         {
@@ -5842,9 +5858,9 @@
     },
     "brent": {
       "value": 87.94,
-      "change": -6.67,
-      "changePercent": -7.05,
-      "previousClose": 94.61,
+      "change": -7.5,
+      "changePercent": -7.86,
+      "previousClose": 95.44,
       "asOf": "2026-12-27",
       "history": [
         {
@@ -5933,9 +5949,9 @@
     },
     "gas": {
       "value": 3.13,
-      "change": -0.14,
-      "changePercent": -4.37,
-      "previousClose": 3.27,
+      "change": -0.37,
+      "changePercent": -10.46,
+      "previousClose": 3.49,
       "asOf": "2026-12-27",
       "history": [
         {
@@ -7366,20 +7382,20 @@
     {
       "name": "Gold",
       "price": 3651.5,
-      "change": 115.7,
-      "changePercent": 3.27
+      "change": 11.9,
+      "changePercent": 0.33
     },
     {
       "name": "Silver",
       "price": 42.81,
-      "change": 2.76,
-      "changePercent": 6.89
+      "change": -0.36,
+      "changePercent": -0.83
     },
     {
       "name": "Copper",
       "price": 5.51,
-      "change": 0.18,
-      "changePercent": 3.38
+      "change": 0,
+      "changePercent": -0.08
     }
   ],
   "housing": {
@@ -7722,6 +7738,13 @@
       "source": "SMH"
     },
     {
+      "title": "Buying a fire extinguisher from the arsonists: To protect us from AI, we have to get more AI",
+      "link": "https://www.smh.com.au/business/companies/buying-a-fire-extinguisher-from-the-arsonists-to-protect-us-from-ai-we-have-to-get-more-ai-20261228-p61o83.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "An explosion of artificial-intelligence-enabled cyberattacks means security costs for companies are soaring, adding to Australians’ cost-of-living crunch. The AI giants will be the big winners.",
+      "pubDate": "Mon, 28 Dec 2026 06:00:00 +1100",
+      "source": "SMH"
+    },
+    {
       "title": "Australia stumbles into untimely transition, with NZ poised to profit",
       "link": "https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056",
       "snippet": "",
@@ -7789,13 +7812,6 @@
       "link": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
       "snippet": "",
       "pubDate": "Sun, 27 Dec 2026 02:16:06 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games",
-      "link": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652",
-      "snippet": "",
-      "pubDate": "Sat, 26 Dec 2026 23:19:30 +0000",
       "source": "ABC"
     }
   ]
