@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-28T07:11:22.723Z",
+  "fetchedAt": "2026-12-28T22:51:13.613Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.01,
-      "changePercent": -2.12,
+      "changePercent": -1.88,
       "previousClose": 0.66,
       "asOf": "2026-12-28",
       "history": [
@@ -1106,7 +1106,7 @@
     "audeur": {
       "value": 0.61,
       "change": 0,
-      "changePercent": 0.36,
+      "changePercent": 0.81,
       "previousClose": 0.6,
       "asOf": "2026-12-28",
       "history": [
@@ -2206,9 +2206,9 @@
       ]
     },
     "audcny": {
-      "value": 4.34,
-      "change": -0.09,
-      "changePercent": -1.96,
+      "value": 4.35,
+      "change": -0.07,
+      "changePercent": -1.62,
       "previousClose": 4.42,
       "asOf": "2026-12-28",
       "history": [
@@ -2290,7 +2290,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 4.34
+          "close": 4.35
         }
       ],
       "label": "AUD/CNY",
@@ -2555,7 +2555,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 4.34
+          "close": 4.35
         }
       ],
       "h6m": [
@@ -2669,7 +2669,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 4.34
+          "close": 4.35
         }
       ],
       "h3y": [
@@ -3303,14 +3303,14 @@
         },
         {
           "date": "2026-12-28",
-          "close": 4.34
+          "close": 4.35
         }
       ]
     },
     "audjpy": {
-      "value": 105.37,
-      "change": -0.33,
-      "changePercent": -0.31,
+      "value": 105.86,
+      "change": 0.17,
+      "changePercent": 0.16,
       "previousClose": 105.69,
       "asOf": "2026-12-28",
       "history": [
@@ -3392,7 +3392,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 105.36
+          "close": 105.86
         }
       ],
       "label": "AUD/JPY",
@@ -3657,7 +3657,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 105.36
+          "close": 105.86
         }
       ],
       "h6m": [
@@ -3771,7 +3771,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 105.36
+          "close": 105.86
         }
       ],
       "h3y": [
@@ -4405,7 +4405,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 105.36
+          "close": 105.86
         }
       ]
     }
@@ -4413,7 +4413,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.01,
-    "changePercent": -2.12,
+    "changePercent": -1.88,
     "previousClose": 0.66,
     "asOf": "2026-12-28",
     "history": [
@@ -5706,9 +5706,9 @@
   },
   "energy": {
     "wti": {
-      "value": 81.1,
-      "change": -1.98,
-      "changePercent": -2.38,
+      "value": 80.12,
+      "change": -2.96,
+      "changePercent": -3.56,
       "previousClose": 83.08,
       "asOf": "2026-12-28",
       "history": [
@@ -5790,16 +5790,16 @@
         },
         {
           "date": "2026-12-28",
-          "close": 81.1
+          "close": 80.12
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 88.39,
-      "change": -7.05,
-      "changePercent": -7.39,
+      "value": 88.07,
+      "change": -7.37,
+      "changePercent": -7.72,
       "previousClose": 95.44,
       "asOf": "2026-12-28",
       "history": [
@@ -5881,16 +5881,16 @@
         },
         {
           "date": "2026-12-28",
-          "close": 88.39
+          "close": 88.07
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 2.95,
-      "change": -0.55,
-      "changePercent": -15.64,
+      "value": 2.75,
+      "change": -0.74,
+      "changePercent": -21.23,
       "previousClose": 3.49,
       "asOf": "2026-12-28",
       "history": [
@@ -5972,7 +5972,7 @@
         },
         {
           "date": "2026-12-28",
-          "close": 2.94
+          "close": 2.75
         }
       ],
       "name": "Natural Gas",
@@ -7321,21 +7321,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3617.8,
-      "change": -21.8,
-      "changePercent": -0.6
+      "price": 3607,
+      "change": -32.6,
+      "changePercent": -0.9
     },
     {
       "name": "Silver",
-      "price": 42.15,
-      "change": -1.02,
-      "changePercent": -2.36
+      "price": 42.1,
+      "change": -1.07,
+      "changePercent": -2.47
     },
     {
       "name": "Copper",
       "price": 5.48,
-      "change": -0.03,
-      "changePercent": -0.59
+      "change": -0.04,
+      "changePercent": -0.73
     }
   ],
   "housing": {
@@ -7678,11 +7678,18 @@
       "source": "SMH"
     },
     {
-      "title": "‘Not in the clear’: The biggest mistake Australians could make after being hacked",
-      "link": "https://www.smh.com.au/business/consumer-affairs/not-in-the-clear-the-biggest-mistake-australians-could-make-after-being-hacked-20261226-p61o5n.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Even if your banking or credit card details haven’t been compromised, credit reporting bodies warn you could be targeted in months to come.",
-      "pubDate": "Sat, 26 Dec 2026 05:00:00 +1100",
+      "title": "After battling Trump, Greenland faces $17b brawl with Aussie miner",
+      "link": "https://www.smh.com.au/business/companies/after-battling-trump-greenland-faces-17b-brawl-with-aussie-miner-20261229-p61owo.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The Greenland government is fighting an Australian miner’s legal claim that is four times bigger than the island nation’s economic output.",
+      "pubDate": "Tue, 29 Dec 2026 05:00:00 +1100",
       "source": "SMH"
+    },
+    {
+      "title": "Australia's fast bowlers go searching for trademark magic, but come up empty",
+      "link": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452",
+      "snippet": "",
+      "pubDate": "Mon, 28 Dec 2026 07:50:01 +0000",
+      "source": "ABC"
     },
     {
       "title": "My $42,000 Chinese electric car won’t spark a Mad Max future",
@@ -7697,13 +7704,6 @@
       "snippet": "An explosion of artificial-intelligence-enabled cyberattacks means security costs for companies are soaring, adding to Australians’ cost-of-living crunch. The AI giants will be the big winners.",
       "pubDate": "Mon, 28 Dec 2026 06:00:00 +1100",
       "source": "SMH"
-    },
-    {
-      "title": "Australia stumbles into untimely transition, with NZ poised to profit",
-      "link": "https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056",
-      "snippet": "",
-      "pubDate": "Sun, 27 Dec 2026 07:52:18 +0000",
-      "source": "ABC"
     },
     {
       "title": "Selling status, prestige and comfort: The psychology behind your loyalty to an airline",
@@ -7727,31 +7727,31 @@
       "source": "SMH"
     },
     {
+      "title": "Live: Black Caps looking to ram home advantage as day four begins",
+      "link": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
+      "snippet": "",
+      "pubDate": "Mon, 28 Dec 2026 22:45:29 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Heat beat Strikers in last-ball BBL thriller at Gabba",
+      "link": "https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122",
+      "snippet": "",
+      "pubDate": "Mon, 28 Dec 2026 20:38:03 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
+      "link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822",
+      "snippet": "",
+      "pubDate": "Mon, 28 Dec 2026 08:08:25 +0000",
+      "source": "ABC"
+    },
+    {
       "title": "Beau Greaves first woman to reach last 16 at world darts titles",
       "link": "https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476",
       "snippet": "",
       "pubDate": "Mon, 28 Dec 2026 03:28:37 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Live: Blundell strikes another century as New Zealand's lead passes 100",
-      "link": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726",
-      "snippet": "",
-      "pubDate": "Sun, 27 Dec 2026 22:44:07 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Boomers duo hit the scoreboard in frustrating NBA defeats",
-      "link": "https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390",
-      "snippet": "",
-      "pubDate": "Sun, 27 Dec 2026 07:59:30 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
-      "link": "https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788",
-      "snippet": "",
-      "pubDate": "Sun, 27 Dec 2026 07:39:27 +0000",
       "source": "ABC"
     }
   ]
