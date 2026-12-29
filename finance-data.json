@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-29T07:32:16.267Z",
+  "fetchedAt": "2026-12-29T20:16:50.815Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.01,
-      "changePercent": -1.76,
+      "changePercent": -2.06,
       "previousClose": 0.66,
       "asOf": "2026-12-29",
       "history": [
@@ -1114,7 +1114,7 @@
     "audeur": {
       "value": 0.61,
       "change": 0.01,
-      "changePercent": 0.98,
+      "changePercent": 1.06,
       "previousClose": 0.6,
       "asOf": "2026-12-29",
       "history": [
@@ -2222,9 +2222,9 @@
       ]
     },
     "audcny": {
-      "value": 4.35,
-      "change": -0.07,
-      "changePercent": -1.67,
+      "value": 4.33,
+      "change": -0.09,
+      "changePercent": -2.02,
       "previousClose": 4.42,
       "asOf": "2026-12-29",
       "history": [
@@ -2310,7 +2310,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 4.35
+          "close": 4.33
         }
       ],
       "label": "AUD/CNY",
@@ -2575,7 +2575,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 4.35
+          "close": 4.33
         }
       ],
       "h6m": [
@@ -2689,7 +2689,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 4.35
+          "close": 4.33
         }
       ],
       "h3y": [
@@ -3327,14 +3327,14 @@
         },
         {
           "date": "2026-12-29",
-          "close": 4.35
+          "close": 4.33
         }
       ]
     },
     "audjpy": {
-      "value": 106.02,
-      "change": 0.33,
-      "changePercent": 0.31,
+      "value": 105.72,
+      "change": 0.03,
+      "changePercent": 0.03,
       "previousClose": 105.69,
       "asOf": "2026-12-29",
       "history": [
@@ -3420,7 +3420,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 106.02
+          "close": 105.72
         }
       ],
       "label": "AUD/JPY",
@@ -3685,7 +3685,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 106.02
+          "close": 105.72
         }
       ],
       "h6m": [
@@ -3799,7 +3799,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 106.02
+          "close": 105.72
         }
       ],
       "h3y": [
@@ -4437,7 +4437,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 106.02
+          "close": 105.72
         }
       ]
     }
@@ -4445,7 +4445,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.01,
-    "changePercent": -1.76,
+    "changePercent": -2.06,
     "previousClose": 0.66,
     "asOf": "2026-12-29",
     "history": [
@@ -5746,9 +5746,9 @@
   },
   "energy": {
     "wti": {
-      "value": 80.85,
-      "change": -1.55,
-      "changePercent": -1.88,
+      "value": 78.83,
+      "change": -3.57,
+      "changePercent": -4.33,
       "previousClose": 82.4,
       "asOf": "2026-12-29",
       "history": [
@@ -5834,16 +5834,16 @@
         },
         {
           "date": "2026-12-29",
-          "close": 80.85
+          "close": 78.83
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 88.88,
-      "change": -6.78,
-      "changePercent": -7.09,
+      "value": 87.05,
+      "change": -8.61,
+      "changePercent": -9,
       "previousClose": 95.66,
       "asOf": "2026-12-29",
       "history": [
@@ -5929,16 +5929,16 @@
         },
         {
           "date": "2026-12-29",
-          "close": 88.88
+          "close": 87.05
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 2.76,
-      "change": -0.63,
-      "changePercent": -18.53,
+      "value": 2.77,
+      "change": -0.61,
+      "changePercent": -18.12,
       "previousClose": 3.38,
       "asOf": "2026-12-29",
       "history": [
@@ -6024,7 +6024,7 @@
         },
         {
           "date": "2026-12-29",
-          "close": 2.76
+          "close": 2.77
         }
       ],
       "name": "Natural Gas",
@@ -6574,6 +6574,10 @@
           "close": 161.1
         },
         {
+          "date": "2026-12-28",
+          "close": 163.02
+        },
+        {
           "date": "2026-12-29",
           "close": 163.02
         }
@@ -6664,6 +6668,10 @@
         {
           "date": "2026-12-23",
           "close": 35.87
+        },
+        {
+          "date": "2026-12-28",
+          "close": 36.1
         },
         {
           "date": "2026-12-29",
@@ -6758,6 +6766,10 @@
           "close": 38.07
         },
         {
+          "date": "2026-12-28",
+          "close": 38.15
+        },
+        {
           "date": "2026-12-29",
           "close": 38.15
         }
@@ -6848,6 +6860,10 @@
         {
           "date": "2026-12-23",
           "close": 33.9
+        },
+        {
+          "date": "2026-12-28",
+          "close": 34.22
         },
         {
           "date": "2026-12-29",
@@ -6944,6 +6960,10 @@
           "close": 58.66
         },
         {
+          "date": "2026-12-28",
+          "close": 58.42
+        },
+        {
           "date": "2026-12-29",
           "close": 58.42
         }
@@ -7034,6 +7054,10 @@
         {
           "date": "2026-12-23",
           "close": 149.2
+        },
+        {
+          "date": "2026-12-28",
+          "close": 147.84
         },
         {
           "date": "2026-12-29",
@@ -7128,6 +7152,10 @@
           "close": 14.4
         },
         {
+          "date": "2026-12-28",
+          "close": 13.92
+        },
+        {
           "date": "2026-12-29",
           "close": 13.92
         }
@@ -7220,6 +7248,10 @@
           "close": 33.09
         },
         {
+          "date": "2026-12-28",
+          "close": 33.37
+        },
+        {
           "date": "2026-12-29",
           "close": 33.37
         }
@@ -7229,21 +7261,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3630.1,
-      "change": -35.7,
-      "changePercent": -0.97
+      "price": 3554.4,
+      "change": -111.4,
+      "changePercent": -3.04
     },
     {
       "name": "Silver",
-      "price": 42.8,
-      "change": -0.12,
-      "changePercent": -0.27
+      "price": 41.29,
+      "change": -1.63,
+      "changePercent": -3.79
     },
     {
       "name": "Copper",
-      "price": 5.5,
-      "change": 0.03,
-      "changePercent": 0.6
+      "price": 5.43,
+      "change": -0.03,
+      "changePercent": -0.54
     }
   ],
   "housing": {
@@ -7586,13 +7618,6 @@
       "source": "SMH"
     },
     {
-      "title": "A highly combustible moment: Will the Fed burst the AI bubble?",
-      "link": "https://www.smh.com.au/business/markets/a-highly-combustible-moment-will-the-fed-burst-the-ai-bubble-20261228-p61oyf.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The US Federal Reserve Board is determined to drive down the inflation rate. Higher interest rates will put pressure on an AI sector that’s already showing some cracks.",
-      "pubDate": "Mon, 28 Dec 2026 13:19:47 +1100",
-      "source": "SMH"
-    },
-    {
       "title": "Gina thought she dodged the hacks. Then came a $1000 loan alert",
       "link": "https://www.smh.com.au/business/consumer-affairs/gina-thought-she-dodged-the-hacks-then-came-a-1000-loan-alert-20261229-p61p2b.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "Someone tried to open a line of credit in the Alone Australia winner’s name. She didn’t even know her data was hacked.",
@@ -7605,6 +7630,20 @@
       "snippet": "The NT’s $1.1 billion power plan pairs solar and batteries with gas as Beetaloo Energy Australia stands out among its peers with plans for an AI data centre hub.",
       "pubDate": "Tue, 29 Dec 2026 10:50:53 +1100",
       "source": "SMH"
+    },
+    {
+      "title": "The battle for bitcoin’s future is about to begin",
+      "link": "https://www.smh.com.au/business/markets/the-battle-for-bitcoins-future-is-about-to-begin-20261230-p61owe.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "The currency is down about 50 per cent since September, but that’s nothing for veterans of bitcoin’s volatility.",
+      "pubDate": "Wed, 30 Dec 2026 05:00:00 +1100",
+      "source": "SMH"
+    },
+    {
+      "title": "Gritty Smith leads Australia's riposte to make a game of MCG Test",
+      "link": "https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982",
+      "snippet": "",
+      "pubDate": "Tue, 29 Dec 2026 07:37:59 +0000",
+      "source": "ABC"
     },
     {
       "title": "Chariot eyes African lithium big league with Nigerian nod",
@@ -7621,45 +7660,38 @@
       "source": "SMH"
     },
     {
-      "title": "My $42,000 Chinese electric car won’t spark a Mad Max future",
-      "link": "https://www.smh.com.au/business/companies/my-42-000-chinese-electric-car-won-t-spark-a-mad-max-future-20261228-p61o5r.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Australia, whose most distinctive contribution to automotive culture is probably the Mad Max dystopia of fuel shortages, has responded to the actual oil crisis in a much more boring way.",
-      "pubDate": "Mon, 28 Dec 2026 09:45:23 +1100",
+      "title": "Green hints at reason for failure to convert Test starts",
+      "link": "https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404",
+      "snippet": "",
+      "pubDate": "Tue, 29 Dec 2026 19:51:28 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Google says hacker stole code for two of its newest AI models",
+      "link": "https://www.smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Experts said it was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+      "pubDate": "Wed, 30 Dec 2026 06:24:12 +1100",
       "source": "SMH"
     },
     {
-      "title": "Buying a fire extinguisher from the arsonists: To protect us from AI, we have to get more AI",
-      "link": "https://www.smh.com.au/business/companies/buying-a-fire-extinguisher-from-the-arsonists-to-protect-us-from-ai-we-have-to-get-more-ai-20261228-p61o83.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "An explosion of artificial-intelligence-enabled cyberattacks means security costs for companies are soaring, adding to Australians’ cost-of-living crunch. The AI giants will be the big winners.",
-      "pubDate": "Mon, 28 Dec 2026 06:00:00 +1100",
+      "title": "Even AI thinks I shouldn’t write this column. I still can’t stop using it",
+      "link": "https://www.smh.com.au/business/the-economy/even-ai-thinks-i-shouldn-t-write-this-column-i-still-can-t-stop-using-it-20261230-p61oxy.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "If you’ve felt the pressure to use AI – or have just found yourself turning to it in daily life – you’re not alone. Here’s why.",
+      "pubDate": "Wed, 30 Dec 2026 05:00:00 +1100",
       "source": "SMH"
+    },
+    {
+      "title": "Quick hits: A graceful grab, a shelled sitter and a Green freeze",
+      "link": "https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802",
+      "snippet": "",
+      "pubDate": "Tue, 29 Dec 2026 07:58:36 +0000",
+      "source": "ABC"
     },
     {
       "title": "'Loved by everyone': Jarman Impey to be remembered as one of the best",
       "link": "https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510",
       "snippet": "",
       "pubDate": "Tue, 29 Dec 2026 04:38:13 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Rising star Gibson just getting started after breakout year",
-      "link": "https://www.abc.net.au/news/2026-12-29/tahlia-gibson-tennis-ranking-rises-australias-womens-number-one/107542950",
-      "snippet": "",
-      "pubDate": "Tue, 29 Dec 2026 03:16:09 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Yachts 'flying' as wind conditions flip in Sydney Hobart race",
-      "link": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
-      "snippet": "",
-      "pubDate": "Mon, 28 Dec 2026 22:49:32 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Unbeaten Smith half-century sets up enthralling Boxing Day Test finale",
-      "link": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
-      "snippet": "",
-      "pubDate": "Mon, 28 Dec 2026 22:45:29 +0000",
       "source": "ABC"
     }
   ]
