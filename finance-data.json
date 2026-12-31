@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-31T07:02:32.521Z",
+  "fetchedAt": "2026-12-31T20:03:36.801Z",
   "fx": {
     "audusd": {
       "value": 0.65,
       "change": -0.02,
-      "changePercent": -2.29,
+      "changePercent": -2.57,
       "previousClose": 0.66,
       "asOf": "2026-12-31",
       "history": [
@@ -1126,7 +1126,7 @@
     "audeur": {
       "value": 0.61,
       "change": 0.01,
-      "changePercent": 0.86,
+      "changePercent": 0.99,
       "previousClose": 0.61,
       "asOf": "2026-12-31",
       "history": [
@@ -2246,9 +2246,9 @@
       ]
     },
     "audcny": {
-      "value": 4.33,
-      "change": -0.1,
-      "changePercent": -2.25,
+      "value": 4.32,
+      "change": -0.11,
+      "changePercent": -2.52,
       "previousClose": 4.43,
       "asOf": "2026-12-31",
       "history": [
@@ -2342,7 +2342,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 4.33
+          "close": 4.32
         }
       ],
       "label": "AUD/CNY",
@@ -2611,7 +2611,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 4.33
+          "close": 4.32
         }
       ],
       "h6m": [
@@ -2725,7 +2725,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 4.33
+          "close": 4.32
         }
       ],
       "h3y": [
@@ -3363,14 +3363,14 @@
         },
         {
           "date": "2026-12-31",
-          "close": 4.33
+          "close": 4.32
         }
       ]
     },
     "audjpy": {
-      "value": 105.47,
-      "change": -0.59,
-      "changePercent": -0.56,
+      "value": 105.5,
+      "change": -0.57,
+      "changePercent": -0.54,
       "previousClose": 106.07,
       "asOf": "2026-12-31",
       "history": [
@@ -3464,7 +3464,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 105.47
+          "close": 105.5
         }
       ],
       "label": "AUD/JPY",
@@ -3733,7 +3733,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 105.47
+          "close": 105.5
         }
       ],
       "h6m": [
@@ -3847,7 +3847,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 105.47
+          "close": 105.5
         }
       ],
       "h3y": [
@@ -4485,7 +4485,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 105.47
+          "close": 105.5
         }
       ]
     }
@@ -4493,7 +4493,7 @@
   "audusd": {
     "value": 0.65,
     "change": -0.02,
-    "changePercent": -2.29,
+    "changePercent": -2.57,
     "previousClose": 0.66,
     "asOf": "2026-12-31",
     "history": [
@@ -5806,9 +5806,9 @@
   },
   "energy": {
     "wti": {
-      "value": 79.39,
-      "change": -3.01,
-      "changePercent": -3.65,
+      "value": 80.98,
+      "change": -1.42,
+      "changePercent": -1.72,
       "previousClose": 82.4,
       "asOf": "2026-12-31",
       "history": [
@@ -5902,16 +5902,16 @@
         },
         {
           "date": "2026-12-31",
-          "close": 79.39
+          "close": 80.98
         }
       ],
       "name": "WTI Crude",
       "unit": "USD/bbl"
     },
     "brent": {
-      "value": 87.54,
-      "change": -8.12,
-      "changePercent": -8.49,
+      "value": 90.25,
+      "change": -5.41,
+      "changePercent": -5.66,
       "previousClose": 95.66,
       "asOf": "2026-12-31",
       "history": [
@@ -6005,16 +6005,16 @@
         },
         {
           "date": "2026-12-31",
-          "close": 87.54
+          "close": 90.25
         }
       ],
       "name": "Brent Crude",
       "unit": "USD/bbl"
     },
     "gas": {
-      "value": 2.75,
-      "change": -0.63,
-      "changePercent": -18.68,
+      "value": 2.69,
+      "change": -0.7,
+      "changePercent": -20.63,
       "previousClose": 3.38,
       "asOf": "2026-12-31",
       "history": [
@@ -6108,7 +6108,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 2.75
+          "close": 2.68
         }
       ],
       "name": "Natural Gas",
@@ -6674,6 +6674,10 @@
           "close": 163.12
         },
         {
+          "date": "2026-12-30",
+          "close": 160.59
+        },
+        {
           "date": "2026-12-31",
           "close": 160.59
         }
@@ -6772,6 +6776,10 @@
         {
           "date": "2026-12-29",
           "close": 36.16
+        },
+        {
+          "date": "2026-12-30",
+          "close": 35.61
         },
         {
           "date": "2026-12-31",
@@ -6874,6 +6882,10 @@
           "close": 38.34
         },
         {
+          "date": "2026-12-30",
+          "close": 37.75
+        },
+        {
           "date": "2026-12-31",
           "close": 37.75
         }
@@ -6972,6 +6984,10 @@
         {
           "date": "2026-12-29",
           "close": 34.13
+        },
+        {
+          "date": "2026-12-30",
+          "close": 33.62
         },
         {
           "date": "2026-12-31",
@@ -7076,6 +7092,10 @@
           "close": 58.33
         },
         {
+          "date": "2026-12-30",
+          "close": 58.93
+        },
+        {
           "date": "2026-12-31",
           "close": 58.93
         }
@@ -7174,6 +7194,10 @@
         {
           "date": "2026-12-29",
           "close": 147.59
+        },
+        {
+          "date": "2026-12-30",
+          "close": 148.61
         },
         {
           "date": "2026-12-31",
@@ -7276,6 +7300,10 @@
           "close": 13.75
         },
         {
+          "date": "2026-12-30",
+          "close": 13.64
+        },
+        {
           "date": "2026-12-31",
           "close": 13.64
         }
@@ -7376,6 +7404,10 @@
           "close": 33.98
         },
         {
+          "date": "2026-12-30",
+          "close": 33.69
+        },
+        {
           "date": "2026-12-31",
           "close": 33.69
         }
@@ -7385,21 +7417,21 @@
   "commodities": [
     {
       "name": "Gold",
-      "price": 3576.1,
-      "change": -89.7,
-      "changePercent": -2.45
+      "price": 3590.3,
+      "change": -75.5,
+      "changePercent": -2.06
     },
     {
       "name": "Silver",
-      "price": 42.16,
-      "change": -0.76,
-      "changePercent": -1.77
+      "price": 42.65,
+      "change": -0.27,
+      "changePercent": -0.62
     },
     {
       "name": "Copper",
-      "price": 6.31,
-      "change": 0.85,
-      "changePercent": 15.58
+      "price": 6.04,
+      "change": 0.57,
+      "changePercent": 10.51
     }
   ],
   "housing": {
@@ -7735,7 +7767,7 @@
   ],
   "news": [
     {
-      "title": "Fraudsters gain access to Australians’ credit data; Commsec hit in separate attack",
+      "title": "Fraudsters gain access to Australians’ credit data; CommSec hit in separate attack",
       "link": "https://www.smh.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
       "snippet": "One of Australia’s largest non-bank loan providers was targeted by fraudsters who used a global credit reporting agency to get information.",
       "pubDate": "Thu, 31 Dec 2026 17:23:04 +1100",
@@ -7763,10 +7795,10 @@
       "source": "SMH"
     },
     {
-      "title": "CEO of Gucci’s owner apologises for saying big spenders were milked ‘like cows’",
-      "link": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "Luca de Meo, chief executive of parent company Kering, described high-end luxury consumers who spend as much as $160,000 a year as “crazy people”.",
-      "pubDate": "Thu, 31 Dec 2026 06:03:52 +1100",
+      "title": "Gojko has never had a credit card. He’s not alone",
+      "link": "https://www.smh.com.au/business/banking-and-finance/gojko-has-never-had-a-credit-card-he-s-not-alone-20270101-p61gkw.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
+      "snippet": "Credit card accounts in Australia have hit a two-decade low. Here’s why customers are choosing other options.",
+      "pubDate": "Fri, 01 Jan 2027 05:00:00 +1100",
       "source": "SMH"
     },
     {
@@ -7784,10 +7816,24 @@
       "source": "SMH"
     },
     {
-      "title": "Black Caps claim to have 'a lot of gas' as they chase rare series win",
-      "link": "https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752",
+      "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+      "link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
       "snippet": "",
-      "pubDate": "Wed, 30 Dec 2026 21:18:36 +0000",
+      "pubDate": "Thu, 31 Dec 2026 19:50:41 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Former number one starting quest for career grand slam in Brisbane",
+      "link": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
+      "snippet": "",
+      "pubDate": "Thu, 31 Dec 2026 18:45:45 +0000",
+      "source": "ABC"
+    },
+    {
+      "title": "Aussie coach addresses Smith's retirement speculation",
+      "link": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
+      "snippet": "",
+      "pubDate": "Thu, 31 Dec 2026 07:33:59 +0000",
       "source": "ABC"
     },
     {
@@ -7803,20 +7849,6 @@
       "snippet": "",
       "pubDate": "Thu, 31 Dec 2026 02:31:01 +0000",
       "source": "ABC"
-    },
-    {
-      "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
-      "link": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
-      "snippet": "",
-      "pubDate": "Thu, 31 Dec 2026 02:20:23 +0000",
-      "source": "ABC"
-    },
-    {
-      "title": "Snapchat pays $540m to settle claims its addictive features harm children",
-      "link": "https://www.smh.com.au/business/companies/snapchat-pays-540m-to-settle-claims-its-addictive-features-harm-children-20261231-p61phf.html?ref=rss&amp;utm_medium=rss&amp;utm_source=rss_business",
-      "snippet": "The social media app has agreed to pay the amount to settle claims by dozens of American states.",
-      "pubDate": "Thu, 31 Dec 2026 09:56:39 +1100",
-      "source": "SMH"
     }
   ]
 }
